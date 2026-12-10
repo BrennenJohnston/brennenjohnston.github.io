@@ -5,7 +5,7 @@ permalink: /sounds/
 ---
 This site makes a few short sounds when you press, scroll or type, so that you can hear what you just did. Every sound is a recording of a real thing, made by a person and shared for others to use. None was made by a computer.
 
-The switch at the top of every page reads "Sounds: on" or "Sounds: off". Pressing it turns every sound off or on, and your choice is kept on this device. Nothing on this site needs sound: each sound has a twin you can see, listed with it below.
+The switch at the top of the menu on every page reads "Sounds: on" or "Sounds: off". Pressing it turns every sound off or on, and your choice is kept on this device. Nothing on this site needs sound: each sound has a twin you can see, listed with it below.
 
 ## What you hear
 

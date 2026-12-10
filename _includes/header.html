@@ -4,12 +4,13 @@
     {%- assign default_paths = site.pages | map: "path" -%}
     {%- assign page_paths = site.header_pages | default: default_paths -%}
     <a class="site-title" rel="author" href="{{ "/" | relative_url }}">{{ site.title | escape }}</a>
+    <a class="menu-link" href="#site-menu">Menu</a>
   </div>
 </header>
 
     {%- if page_paths -%}
     <div class="small">
-      <nav class="site-nav" aria-label="Main">
+      <nav class="site-nav" id="site-menu" tabindex="-1" aria-label="Main">
 
         <div class="trigger"><button type="button" id="sounds-switch" aria-labelledby="sounds-label" hidden><img src="{{ '/assets/images/icons/nuvola/apps-kmix.png' | relative_url }}" alt="" width="24" height="24"> <span id="sounds-label">Sounds: off</span></button>
           {%- for path in page_paths -%}
