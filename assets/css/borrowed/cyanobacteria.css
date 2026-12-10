@@ -88,6 +88,8 @@
    Added on 2026-11-16, approved by the owner (FD-168): ledger line L95, after the player's rules (L89), one @media (scripting: enabled) block
      that holds the space of the Sounds switch and the menu's music player while they are still hidden, invisible (visibility: hidden keeps them
      out of the Tab order and from screen readers), so the page does not move down when the script shows them. Without scripts, nothing is held.
+   Changed on 2026-12-10, approved by the owner: ledger line L108, max-width: 100% added to .small, so the menu column is never wider than the
+     screen and no page scrolls sideways at 320 px.
 */
 
 /* start light mode styling */
@@ -206,7 +208,7 @@ body {
 	background-image: linear-gradient(rgba(255,255,255,0.28), rgba(255,255,255,0) 160px);
 }
 /* these control the column widths */
-.small { flex: 1 1 9%; }
+.small { flex: 1 1 9%; max-width: 100%; }
 .large { flex: 1 1 65%; min-width: 0; overflow-wrap: break-word; }
 .full { flex: 1 1 100%; }
 .half { flex: 1 1 49%; }
