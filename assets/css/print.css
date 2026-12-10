@@ -1,0 +1,49 @@
+/* Paper: what Ctrl+P and "Save as PDF" give.
+   _includes/head.html loads this with media="print", after the screen's stylesheets, so nothing here reaches the screen.
+   Written for this site: ledger lines L104 to L107 in README.md. */
+
+/* the look's settings, as black ink on white paper (L104) */
+@page { margin: 12mm; }
+:root {
+  --text: #000000;
+  --accent: #000000;
+  --border: #000000;
+  --sky: transparent;
+  --frame: transparent;
+  --box: transparent;
+  --pane: transparent;
+  --edge: 0;
+  --lift: none;
+  --gloss: none;
+  --glow: none;
+  --glow-title: none;
+  --w7-surface: transparent;
+  --w7-w-bg: transparent;
+  --w7-w-bd: transparent;
+  --w7-w-grad: none;
+  --w7-w-glass: none;
+  --w7-w-space: 0px;
+}
+body { background: none; margin: 0; padding: 0; }
+.title-bar-text { color: var(--text); }
+.window::before, .window.glass::after { display: none; }
+.container, .window, .window-body, .window > .title-bar, aside.home > section.full ul.post-list img { box-shadow: none; }
+
+/* what does nothing on paper (L105) */
+.a11y-kb-only, nav, .music-mini, #music-deck, audio, .footer-col-3 { display: none; }
+p:has(+ audio), section:has(#link-code) { display: none; }
+
+/* the boxes one under another, and what stays whole on a sheet (L106) */
+.container, .home { display: block; max-width: none; margin: 0; padding: 0; border: 0; }
+header, section, .site-footer .wrapper, .post-list-heading { padding: 0; }
+section, .site-footer { margin-block: 0 6mm; }
+header, h1, h2, .site-footer { text-align: start; }
+h1, h2, h3, p, .post-list-heading { margin-inline: 0; }
+h1, h2, h3, .title-bar { break-after: avoid; }
+p:has(+ ul.post-list) { break-after: avoid; }
+.home > section > .window, li, tr, figure, img { break-inside: avoid; }
+img { width: auto; max-height: 75mm; }
+li > a, .post-link { display: inline; }
+
+/* an outside link's address after its words (L107) */
+a[href^="http"]::after { content: " (" attr(href) ")"; overflow-wrap: anywhere; }

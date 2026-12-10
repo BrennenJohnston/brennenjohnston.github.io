@@ -141,8 +141,12 @@ The project photographs are my own; the two symposium photographs on the collabo
 | L101 | The Volume slider, with its label, in the music player under the menu, as the small window's player has | `_includes/music-player.html` |
 | L102 | Starts the music at half volume: both Volume sliders start in the middle, and the script gives every piece the slider's level | `_includes/music-player.html`, `player.html`, `assets/js/sound.js` |
 | L103 | Takes the Volume slider out where the browser does not let a page set the volume, as Safari on an iPhone or iPad, so no slider is shown that does nothing | `assets/js/sound.js` |
+| L104 | Loads the print stylesheet, and prints the pages as black ink on white paper | `_includes/head.html`, `assets/css/print.css` |
+| L105 | Leaves off the paper what does nothing there: the menus, the players and the link code box | `assets/css/print.css` |
+| L106 | Fills the sheets: the boxes one under another, and no card, photo or table row cut in two | `assets/css/print.css` |
+| L107 | Prints an outside link's address after its words | `assets/css/print.css` |
 
-The missing numbers were never needed in the site: licensed pieces covered L2, L6 and L7, L3 and L5 were dropped, and L8 was a one-off script outside the site. L19 to L31 came in a second pass, after I tested the first version and wanted the light glass and the arrangement of the site I took inspiration from back without losing the accessibility work. L32 to L36 are 18 condition and loop lines the project templates have had since July 2026, before this ledger began; I approved them as they stand. L37 came with the Tactile Map guide page. L38 to L82 came with the sounds in November 2026. L97 to L100 came from a check with the NVDA screen reader in November 2026. L101 to L103 came with the music player's volume the same month. The sound script is cut down from one I wrote for the OpenSCAD Assistive Forge; the lines it shares with that project are my own and have no numbers, and the numbered lines are the ones written or reshaped for this site.
+The missing numbers were never needed in the site: licensed pieces covered L2, L6 and L7, L3 and L5 were dropped, and L8 was a one-off script outside the site. L19 to L31 came in a second pass, after I tested the first version and wanted the light glass and the arrangement of the site I took inspiration from back without losing the accessibility work. L32 to L36 are 18 condition and loop lines the project templates have had since July 2026, before this ledger began; I approved them as they stand. L37 came with the Tactile Map guide page. L38 to L82 came with the sounds in November 2026. L97 to L100 came from a check with the NVDA screen reader in November 2026. L101 to L103 came with the music player's volume the same month. L104 to L107 came with the print layout in December 2026. The sound script is cut down from one I wrote for the OpenSCAD Assistive Forge; the lines it shares with that project are my own and have no numbers, and the numbered lines are the ones written or reshaped for this site.
 
 - **Adding a piece.** First save it untouched, with its license text, in `vendor/pristine/`; then add its row to `vendor/pristine/PROVENANCE.md`; then add its author to `_data/credits.yml`, so the footer and the Credits page name them; only then use it in a stylesheet or a template.
 - **Photo sizes.** `_data/image-sizes.yml` holds every project photo's width and height, so a page holds each photo's space while it loads. A new photo missing from that list still shows, just without the held space; to add it, copy an entry with the photo's path, width and height.
@@ -171,6 +175,7 @@ The missing numbers were never needed in the site: licensed pieces covered L2, L
 ├── vendor/pristine/       # Untouched copies of every borrowed piece, with PROVENANCE.md (not published)
 └── assets/
     ├── css/fonts.css      # The typeface's font faces
+    ├── css/print.css      # What a page looks like on paper
     ├── css/borrowed/      # The adapted stylesheets: 7.css, Cyanobacteria, a11y-boilerplate
     ├── fonts/             # M PLUS Rounded 1c, self-hosted, with its license
     ├── js/sound.js        # The one script: optional sounds and their switch
