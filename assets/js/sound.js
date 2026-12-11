@@ -10,7 +10,6 @@
 const KEY_SETS = {
   buttons: ['button-1', 'button-2'],
   links: ['link-1', 'link-2', 'link-3'],
-  typing: ['typing-1', 'typing-2'],
 };
 // A scroll's tick:
 // four takes in turn, down a little lower and up a little higher, each
@@ -38,7 +37,6 @@ const GROUP_LEVELS_DB = {
   buttons: 0,
   links: -3,
   arrive: -6,
-  typing: -12,
   scroll: -16,
   hover: -18,
   whoosh: -14,
@@ -209,7 +207,7 @@ async function _start(
 
 /**
  * The gain a group's sounds pass through, or null before the first sound.
- * @param {'buttons'|'links'|'arrive'|'typing'|'scroll'|'hover'|'whoosh'|'moments'} name
+ * @param {'buttons'|'links'|'arrive'|'scroll'|'hover'|'whoosh'|'moments'} name
  * @returns {GainNode|null}
  */
 export function soundGroup(name) {
@@ -241,7 +239,7 @@ export function preloadMomentSounds() {
 
 /**
  * Fetch a set's key files now, once, so the first press is not waiting.
- * @param {'buttons'|'links'|'typing'} set
+ * @param {'buttons'|'links'} set
  */
 export function preloadKeySounds(set) {
   const takes = KEY_SETS[set];
@@ -268,7 +266,7 @@ const _stray = () => Math.random() * 2 - 1;
 /**
  * Play a key for a button: the set's keys take turns, so a repeated press
  * does not stutter on one recording.
- * @param {'buttons'|'links'|'typing'} set - The key set
+ * @param {'buttons'|'links'} set - The key set
  * @returns {Promise<number>} The sound's length in seconds once it has begun
  */
 export async function playKeySound(set) {
@@ -753,34 +751,6 @@ function _installScrollTicks() {
   for (const [type, fn] of listeners) {
     document.addEventListener(type, fn, { capture: true, passive: true });
   }
-}
-
-// Typing in the link code box is a quiet key per change, at most this many
-// a second; a change that would sound sooner is passed over.
-const TYPING_PER_SECOND = 14;
-let _typingLastAt = -Infinity;
-
-function _playTypingSound() {
-  if (!_soundsOn || !_mayStart()) return;
-  playKeySound('typing').catch((error) => {
-    console.warn('[Sounds] A typing sound did not play:', error);
-  });
-}
-
-function _installTypingSounds() {
-  const box = document.getElementById('link-code');
-  if (!box) return;
-  // The box's sounds are fetched when it takes focus.
-  box.addEventListener('focus', () => {
-    if (_soundsOn) preloadKeySounds('typing');
-  });
-  // A change in the box: the quiet key. A paste is one change.
-  box.addEventListener('input', () => {
-    const now = performance.now();
-    if (now - _typingLastAt < 1000 / TYPING_PER_SECOND) return;
-    _typingLastAt = now;
-    _playTypingSound();
-  });
 }
 
 // Hover. This block and its one call in _startSounds are the whole cue:
@@ -1358,7 +1328,6 @@ function _startSounds() {
   _installPressSounds();
   _installLinkWait();
   _installScrollTicks();
-  _installTypingSounds();
   _installHoverSounds();
   _installArrival();
   _installWhoosh();

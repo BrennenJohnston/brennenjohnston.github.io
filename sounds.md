@@ -3,7 +3,7 @@ layout: page
 title: Sounds
 permalink: /sounds/
 ---
-This site makes a few short sounds when you press, scroll or type, so that you can hear what you just did. Every sound is a recording of a real thing, made by a person and shared for others to use. None was made by a computer.
+This site makes a few short sounds when you press or scroll, so that you can hear what you just did. Every sound is a recording of a real thing, made by a person and shared for others to use. None was made by a computer.
 
 The switch at the top of the menu on every page reads "Sounds: on" or "Sounds: off". Pressing it turns every sound off or on, and your choice is kept on this device. Nothing on this site needs sound: each sound has a twin you can see, listed with it below.
 
@@ -99,18 +99,6 @@ Recorded by jpkweli: "[Glass Being Set on Counter.wav](https://freesound.org/peo
 <p>[bamboo swish]</p>
 
 Recorded by qubodup: "[Whoosh](https://freesound.org/people/qubodup/sounds/60013/)", [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
-
-### Typing in the link code box
-
-- When: you type or paste in the box named "Code for a link to this site" on the home page.
-- Why: it tells you each change registered.
-- Without sound: the text changing.
-
-<p id="play-typing">Play the pen click</p>
-<audio controls preload="none" aria-labelledby="play-typing" src="{{ '/assets/sounds/keys/typing-1.wav' | relative_url }}"><track kind="captions" srclang="en" label="English" src="{{ '/assets/sounds/captions/typing.vtt' | relative_url }}"></audio>
-<p>[pen click]</p>
-
-Recorded by XxBirdoxX: "[Pen Clicks-GAIN_01.wav](https://freesound.org/people/XxBirdoxX/sounds/52283/)", [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 ### Turning sounds on
 

@@ -94,6 +94,7 @@
      goes after the content and the header's Menu link shows, only in browsers with reading-flow, which moves the Tab order too.
    Added on 2026-12-10, approved by the owner: ledger line L112, after the tiles (L29), the home page's tiles as rows that fill up, the newest
      project's tile across the width. Its photo sits beside its words, in a 3 to 2 shape, where each can be 260 px wide.
+   Changed on 2026-12-11, approved by the owner: ledger line L30 lost its rule for the small home boxes, as the home page has none left.
 */
 
 /* start light mode styling */
@@ -416,7 +417,6 @@ nav[aria-label="Breadcrumb"] a { background: none; }
 .home > section.full > ul.post-list > li:first-child > .window > .window-body > * { grid-column: -2 / -1; }
 .home > section.full > ul.post-list > li:first-child > .window > .window-body > img { grid-column: 1; grid-row: 1 / span 5; height: auto; aspect-ratio: 3 / 2; }
 .home > section[aria-labelledby="wa-residents"] { flex: 2 1 300px; }
-.home > section.small { flex: 1 1 200px; }
 aside.home > section[aria-labelledby="sidebar-updates"] { flex: 1 1 100%; }
 aside.home > section[aria-labelledby="sidebar-updates"] ul.post-list {
   display: grid;
