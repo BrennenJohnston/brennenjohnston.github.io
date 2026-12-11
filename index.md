@@ -46,16 +46,3 @@ nav_icon: /assets/images/icons/nuvola/apps-kfm_home.png
     </div>
   </div>
 </section>
-
-<section class="small">
-  <div class="window glass active">
-    <div class="title-bar">
-      <div class="title-bar-text"><h2>Link to this site</h2></div>
-    </div>
-    <div class="window-body has-space">
-      <p><a class="post-link" href="{{ '/' | relative_url }}">DIY Assistive Technology created by Brennen</a></p>
-      <label for="link-code">Code for a link to this site</label>
-      <textarea id="link-code" rows="3">&lt;a href="https://brennenjohnston.github.io/"&gt;DIY Assistive Technology created by Brennen&lt;/a&gt;</textarea>
-    </div>
-  </div>
-</section>

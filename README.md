@@ -29,7 +29,6 @@ The look of this site is a collage of pieces other people made and shared under 
 | The scroll sound, a laptop's disc drive spinning, [20081117kijjaz-PowerBookCDROM01.wav](https://freesound.org/people/kijjaz/sounds/63249/) | kijjaz | CC0 |
 | The sound at the top and bottom of a page, [Glass Being Set on Counter.wav](https://freesound.org/people/jpkweli/sounds/154773/) | jpkweli | CC0 |
 | The auto scroll sound, a bamboo stick swished, [Whoosh](https://freesound.org/people/qubodup/sounds/60013/) | qubodup | CC0 |
-| The typing sound, a pen click, [Pen Clicks-GAIN_01.wav](https://freesound.org/people/XxBirdoxX/sounds/52283/) | XxBirdoxX | CC0 |
 | The sound for pointing at a button, a drip recorded under water, [Dripping.wav](https://freesound.org/people/digifishmusic/sounds/46934/) | digifishmusic | CC BY 4.0 |
 | The sound for turning sounds on, from the [Oxygen sound theme](https://github.com/KDE/oxygen-sounds) | Nuno Filipe Povoa | GNU LGPL 3.0 or later |
 | The notes of the switch's tune, [Canon per 3 Violini e Basso](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2047), Pachelbel, typeset by Michael Fischer v. Mollard | Mutopia Project | CC BY 4.0 |
@@ -75,7 +74,7 @@ The project photographs are my own; the two symposium photographs on the collabo
 | L35 | Shows a section's sentence and its project cards, or its empty message when it has none | `_includes/project-list.html` |
 | L36 | Shows each status section of a category page only when it has projects, and a message when the category has none | `_includes/category-page.html` |
 | L37 | Aligns the Tactile Map guide's row headers to the left at normal weight, like the PDF | `assets/css/borrowed/cyanobacteria.css` |
-| L38 | Names the sound files for a button press, a link press and typing | `assets/js/sound.js` |
+| L38 | Names the sound files for a button press and a link press | `assets/js/sound.js` |
 | L39 | Names the sound files for a scroll tick and for the top and bottom of a page | `assets/js/sound.js` |
 | L40 | Builds a press sound's address | `assets/js/sound.js` |
 | L41 | Plays a press sound's takes in turn, so a repeated press does not repeat one recording | `assets/js/sound.js` |
@@ -97,8 +96,8 @@ The project photographs are my own; the two symposium photographs on the collabo
 | L57 | Holds every sound back until the visitor has pressed something, as browsers require | `assets/js/sound.js` |
 | L58 | Plays a scroll tick and the sound for the top and bottom of a page | `assets/js/sound.js` |
 | L59 | Listens for scrolling by hand and tells it from a scroll the page makes by itself | `assets/js/sound.js` |
-| L60 | Plays a pen click for each change in the link code box | `assets/js/sound.js` |
-| L61 | Starts the scroll and typing sounds | `assets/js/sound.js` |
+| L60 | The sound for typing, a pen click; removed with the link code box | none |
+| L61 | Starts the scroll sounds | `assets/js/sound.js` |
 | L62 | The arrival sound: a note left at a press and read by the page it leads to | `assets/js/sound.js` |
 | L63 | Starts the arrival sound | `assets/js/sound.js` |
 | L64 | Fetches the sounds at the first sign of a hand, not as the page loads, so pages stay light | `assets/js/sound.js` |
@@ -142,7 +141,7 @@ The project photographs are my own; the two symposium photographs on the collabo
 | L102 | Starts the music at half volume: both Volume sliders start in the middle, and the script gives every piece the slider's level | `_includes/music-player.html`, `player.html`, `assets/js/sound.js` |
 | L103 | Takes the Volume slider out where the browser does not let a page set the volume, as Safari on an iPhone or iPad, so no slider is shown that does nothing | `assets/js/sound.js` |
 | L104 | Loads the print stylesheet, and prints the pages as black ink on white paper | `_includes/head.html`, `assets/css/print.css` |
-| L105 | Leaves off the paper what does nothing there: the menus, the players and the link code box | `assets/css/print.css` |
+| L105 | Leaves off the paper what does nothing there: the menus and the players | `assets/css/print.css` |
 | L106 | Fills the sheets: the boxes one under another, and no card, photo or table row cut in two | `assets/css/print.css` |
 | L107 | Prints an outside link's address after its words | `assets/css/print.css` |
 | L108 | Keeps the menu column, with its music player, inside a narrow screen | `assets/css/borrowed/cyanobacteria.css` |

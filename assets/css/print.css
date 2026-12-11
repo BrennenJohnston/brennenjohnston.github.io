@@ -31,7 +31,7 @@ body { background: none; margin: 0; padding: 0; }
 
 /* what does nothing on paper (L105) */
 .a11y-kb-only, nav, .music-mini, #music-deck, audio, .footer-col-3 { display: none; }
-p:has(+ audio), section:has(#link-code) { display: none; }
+p:has(+ audio) { display: none; }
 
 /* the boxes one under another, and what stays whole on a sheet (L106) */
 .container, .home { display: block; max-width: none; margin: 0; padding: 0; border: 0; }
