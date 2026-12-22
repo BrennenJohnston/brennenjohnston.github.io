@@ -99,6 +99,9 @@
      words, the header's Menu link and the site's title; and that link, the player's heading and the track's title at the size of the other small
      headings. The rendered-contrast tool had found them below their need (the lowest 2.39:1). Measured after the change on seven pages at 1280,
      1920 and 412 px, the lowest are 4.82:1 for normal text and 3.47:1 for large text.
+   Added on 2026-12-22, approved by the owner: ledger line L114, each section's own background. The wallpaper's address became a token,
+     --wallpaper, beside --behind-photo, and after the body rule each section's class sets both: the picture and its average color.
+     Measured at 1280, 1920 and 412 px, with the lowest 5.40:1 for normal text, 3.64:1 for large text and 3.09:1 for box edges.
 */
 
 /* start light mode styling */
@@ -110,6 +113,7 @@
 		--gradient-top: rgba(255,255,255,0.05);
 		--gradient-bottom: rgba(3,97,174,0.9);
 		--behind-photo: #75916c;
+		--wallpaper: url(/assets/images/site/wallpaper.jpg);
 		--sky: rgba(63,147,232,0.6);
 		--frame: rgba(63,147,232,0.42);
 		--box: rgba(63,147,232,0.35);
@@ -191,13 +195,20 @@ body {
 
 	/* page background pattern */
 	background-color: var(--behind-photo);
-	background-image: url(/assets/images/site/wallpaper.jpg);
+	background-image: var(--wallpaper);
 	background-size: cover;
 	background-position: center;
 	background-attachment: fixed;
 	background-repeat: no-repeat;
 }
 
+
+/* each section's own background (L114) */
+.scene-projects { --wallpaper: url(/assets/images/site/wallpaper-projects.jpg); --behind-photo: #72989a; }
+.scene-collaborations { --wallpaper: url(/assets/images/site/wallpaper-collaborations.jpg); --behind-photo: #93bab0; }
+.scene-resources { --wallpaper: url(/assets/images/site/wallpaper-resources.jpg); --behind-photo: #70a9c3; }
+.scene-about { --wallpaper: url(/assets/images/site/wallpaper-about.jpg); --behind-photo: #89c7c8; }
+.scene-lost { --wallpaper: url(/assets/images/site/wallpaper-lost.jpg); --behind-photo: #4d7398; }
 
 .container {
 	max-width: 68rem;

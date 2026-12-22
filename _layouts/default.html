@@ -3,7 +3,7 @@
 
   {%- include head.html -%}
 
-  <body>
+  <body{% if page.scene %} class="scene-{{ page.scene }}"{% endif %}>
 
     <a class="a11y-kb-only" href="#main">Skip to main content</a>
 

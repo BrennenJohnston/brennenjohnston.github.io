@@ -20,6 +20,7 @@ The look of this site is a collage of pieces other people made and shared under 
 | The typeface, [M PLUS Rounded 1c](https://fonts.google.com/specimen/M+PLUS+Rounded+1c) | Coji Morishita and the M+ Fonts Project | SIL Open Font License 1.1 |
 | The icons, [Nuvola](http://web.archive.org/web/20090831103737/http://www.icon-king.com/projects/nuvola/) | David Vignoni | GNU LGPL 2.1 |
 | The bubble wallpaper, [Bubble Rain](https://www.flickr.com/photos/44124348109@N01/10525957/), edited for brightness and color | Steve Jurvetson | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| Five section backgrounds, [Street with a View 07](https://commons.wikimedia.org/wiki/File:Street_with_a_View_07_%28Sangsang_Plus%29.jpg), [City in the landscape 05](https://commons.wikimedia.org/wiki/File:City_in_the_landscape_05_%28expression_of_ideas%29.jpg), [Scenery in the sea 02](https://commons.wikimedia.org/wiki/File:Scenery_in_the_sea_02_%28expression_of_ideas%29.jpg), [Soap bubble on the grass 01](https://commons.wikimedia.org/wiki/File:Soap_bubble_on_the_grass_01_%28expression_of_the_ideation%29.jpg) and [Buds on the water 01](https://commons.wikimedia.org/wiki/File:Buds_on_the_water_01_%28expression_of_ideas%29.jpg) | Asadal | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | The feed link, [jekyll-feed](https://github.com/jekyll/jekyll-feed) | Ben Balter and jekyll-feed contributors | MIT License |
 | The skip link and the hidden heading, [a11y-boilerplate](https://github.com/jbmoelker/a11y-boilerplate) | Jasper Moelker | MIT License |
 | The two KEMi symposium photographs on the collaborations page | Kren Engineering-based Medicine Initiative (KEMi), University of Washington | used with KEMi's permission |
@@ -150,6 +151,7 @@ The project photographs are my own; the two symposium photographs on the collabo
 | L111 | Puts the skip link's target just inside the main region, so that Chrome's Tab does not skip the content when L109 is on | `_layouts/default.html` |
 | L112 | Puts the newest project's tile across the width, with its photo beside its words where there is room | `assets/css/borrowed/cyanobacteria.css` |
 | L113 | A dark glow and a larger, bolder size that keep the music player's titles, the "Menu" link and the site's title readable on the light glass | `assets/css/borrowed/cyanobacteria.css` |
+| L114 | Gives each section its own background | `_config.yml`, `_layouts/default.html`, `assets/css/borrowed/cyanobacteria.css` |
 
 The missing numbers were never needed in the site: licensed pieces covered L2, L6 and L7, L3 and L5 were dropped, and L8 was a one-off script outside the site. L19 to L31 came in a second pass, after I tested the first version and wanted the light glass and the arrangement of the site I took inspiration from back without losing the accessibility work. L32 to L36 are 18 condition and loop lines the project templates have had since July 2026, before this ledger began; I approved them as they stand. L37 came with the Tactile Map guide page. L38 to L82 came with the sounds in November 2026. L97 to L100 came from a check with the NVDA screen reader in November 2026. L101 to L103 came with the music player's volume the same month. L104 to L107 came with the print layout in December 2026. L108 came with a fix for narrow screens the same month. L109 to L111 came with the phone layout, also that month. The sound script is cut down from one I wrote for the OpenSCAD Assistive Forge; the lines it shares with that project are my own and have no numbers, and the numbered lines are the ones written or reshaped for this site.
 
@@ -189,7 +191,7 @@ The missing numbers were never needed in the site: licensed pieces covered L2, L
     └── images/
         ├── icons/nuvola/  # Nuvola icons, with their license
         ├── collaborations/   # The two KEMi symposium photographs
-        ├── site/          # The Bubble Rain wallpaper and its edit settings
+        ├── site/          # The wallpapers, and the Bubble Rain one's edit settings
         └── projects/<slug>/   # Photos, one folder per project
 ```
 

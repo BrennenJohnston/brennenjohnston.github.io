@@ -2,7 +2,32 @@
   piece: "the bubble wallpaper, Bubble Rain, edited for brightness and color"
   url: "https://www.flickr.com/photos/44124348109@N01/10525957/"
   license: '<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>'
-  where: "every page"
+  where: "every page without its own background"
+- author: "Asadal"
+  piece: 'the background of the projects pages, "Street with a View 07", 2007, made smaller'
+  url: "https://commons.wikimedia.org/wiki/File:Street_with_a_View_07_(Sangsang_Plus).jpg"
+  license: '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>'
+  where: "the projects pages"
+- author: "Asadal"
+  piece: 'the background of the Collaborations page, "City in the landscape 05", 2007, saved lighter'
+  url: "https://commons.wikimedia.org/wiki/File:City_in_the_landscape_05_(expression_of_ideas).jpg"
+  license: '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>'
+  where: "the Collaborations page"
+- author: "Asadal"
+  piece: 'the background of the Resource Hub, "Scenery in the sea 02", 2007, saved lighter'
+  url: "https://commons.wikimedia.org/wiki/File:Scenery_in_the_sea_02_(expression_of_ideas).jpg"
+  license: '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>'
+  where: "the Resource Hub and the guides"
+- author: "Asadal"
+  piece: 'the background of the About page, "Soap bubble on the grass 01", 2007, saved lighter'
+  url: "https://commons.wikimedia.org/wiki/File:Soap_bubble_on_the_grass_01_(expression_of_the_ideation).jpg"
+  license: '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>'
+  where: "the About page"
+- author: "Asadal"
+  piece: 'the background of the page not found, "Buds on the water 01", 2007, saved lighter'
+  url: "https://commons.wikimedia.org/wiki/File:Buds_on_the_water_01_(expression_of_ideas).jpg"
+  license: '<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>'
+  where: "the page not found"
 - author: "Coji Morishita and the M+ Fonts Project"
   piece: "the typeface M PLUS Rounded 1c"
   url: "https://fonts.google.com/specimen/M+PLUS+Rounded+1c"
