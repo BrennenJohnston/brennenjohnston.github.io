@@ -95,6 +95,10 @@
    Added on 2026-12-10, approved by the owner: ledger line L112, after the tiles (L29), the home page's tiles as rows that fill up, the newest
      project's tile across the width. Its photo sits beside its words, in a 3 to 2 shape, where each can be 260 px wide.
    Changed on 2026-12-11, approved by the owner: ledger line L30 lost its rule for the small home boxes, as the home page has none left.
+   Added on 2026-12-22, approved by the owner: ledger line L113, after the glow rules, the titles' dark glow twice over behind the music player's
+     words, the header's Menu link and the site's title; and that link, the player's heading and the track's title at the size of the other small
+     headings. The rendered-contrast tool had found them below their need (the lowest 2.39:1). Measured after the change on seven pages at 1280,
+     1920 and 412 px, the lowest are 4.82:1 for normal text and 3.47:1 for large text.
 */
 
 /* start light mode styling */
@@ -384,6 +388,9 @@ nav[aria-label="Breadcrumb"] a { background: none; }
 .site-footer section, .window-body section { background: none; box-shadow: none; }
 .title-bar-text, .site-title, .post-list-heading { text-shadow: var(--glow-title); }
 .window-body, .site-footer .wrapper, nav[aria-label="Breadcrumb"], textarea { text-shadow: none; }
+/* the music player's words, and the title and Menu link on a phone, kept readable on the light glass (L113) */
+.music-screen, .menu-link, .site-title { text-shadow: var(--glow-title), var(--glow-title); }
+.music-mini .title-bar-text, .music-mini .music-now strong, .menu-link { font-size: 1.1875rem; font-weight: 700; }
 .post-list-heading { display: block; margin: 2px 2px 12px; padding: 6px 10px; border: var(--edge); border-radius: 12px; background: var(--gloss), var(--sky); box-shadow: var(--lift); font-weight: 700; }
 
 /* the compromise look (D10): the latest projects as tiles in a row (L29) and the box rows (L30) */
