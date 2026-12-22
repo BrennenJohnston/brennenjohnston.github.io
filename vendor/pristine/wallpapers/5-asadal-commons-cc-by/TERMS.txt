@@ -1,0 +1,35 @@
+The five section backgrounds (Wikimedia Commons, CC BY 4.0), chosen by the owner on 2026-12-22.
+Originals and the pages beside them fetched 2026-12-22. Each original matches the SHA-1 that Commons reports.
+
+All five are by Asadal (아사달), a Korean design company, and dated 2007:
+  Street with a View 07, 2007-10-11
+    https://commons.wikimedia.org/wiki/File:Street_with_a_View_07_(Sangsang_Plus).jpg
+    Gongu Madang number 9046170
+  City in the landscape 05, 2007-03-09
+    https://commons.wikimedia.org/wiki/File:City_in_the_landscape_05_(expression_of_ideas).jpg
+    Gongu Madang number 9045949
+  Scenery in the sea 02, 2007-10-19
+    https://commons.wikimedia.org/wiki/File:Scenery_in_the_sea_02_(expression_of_ideas).jpg
+    Gongu Madang number 9046190
+  Soap bubble on the grass 01, 2007-02-28
+    https://commons.wikimedia.org/wiki/File:Soap_bubble_on_the_grass_01_(expression_of_the_ideation).jpg
+    Gongu Madang number 9045941
+  Buds on the water 01, 2007-06-27
+    https://commons.wikimedia.org/wiki/File:Buds_on_the_water_01_(expression_of_ideas).jpg
+    Gongu Madang number 9046031
+
+Each Commons page (commons-page-*.html, with its source and metadata in commons-api-*.json) names Asadal as
+the author, CC BY 4.0 as the license, and as its source the page on Gongu Madang, the Korea Copyright
+Commission's site for shared works:
+  https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=NUMBER&menuNo=200018
+On 2026-12-22 that site was read for two other Asadal works (9048518 and 9046203). Both pages say the work is
+offered under CC BY and link https://creativecommons.org/licenses/by/4.0/. The five pages for these pictures
+were not read there: the site's robots.txt asks AI tools to stay away, so a person has to open them.
+
+License text: ../../sounds/licenses/CC-BY-4.0.txt
+The license asks that the author be credited, that the license be linked, and that changes be named. The
+site's copies are smaller or saved lighter, and the credits say so.
+
+Seen in the pictures: a laptop on a lawn with a city in a bubble; a city under a glass dome with doves; the
+sea floor with fish and a city in a bubble, with New York's World Trade Center among its buildings; grass with
+soap bubbles and a butterfly; a sprout in a glass ball on night water. No people.
