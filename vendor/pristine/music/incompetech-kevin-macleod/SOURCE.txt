@@ -1,13 +1,18 @@
 What incompetech.com said about each piece of the music player when it
-was read and its file downloaded, on 2026-11-11.
+was read and its file downloaded: the first three on 2026-11-11, the other
+three on 2026-12-23.
 
-The music files are kept once. The site plays the downloads themselves,
-unchanged but for their names, from assets/music/; SHA256SUMS.txt beside
-this file holds their checksums from the download, so those copies can be
-checked against it (run sha256sum -c SHA256SUMS.txt in this folder). The
-pages that were read are not kept in this repository but with the owner's
-working files; the SHA-256 of each is given here so that copy can be
-checked.
+The files in assets/music/ are changed. On 2026-12-23 each was made once from
+its download with LAME: 96 kilobits a second in place of 320, the same length
+and sample rate. All but "Local Forecast - Elevator" were made quieter by the
+amount given below, so that the six sound equally loud (ITU-R BS.1770-4).
+SHA256SUMS.txt beside this file holds the checksums of the files the site
+plays (run sha256sum -c SHA256SUMS.txt in this folder).
+
+The downloads themselves and the pages that were read are not kept here but
+with the owner's working files; the SHA-256 of each is given below, so that
+those copies can be checked. The first three downloads were also the site's own
+files until 2026-12-23, so this repository's history holds them.
 
 The license, as incompetech's FAQ (https://incompetech.com/music/royalty-free/faq.html) gives it:
   "Licensed under Creative Commons: By Attribution 4.0"
@@ -19,20 +24,50 @@ The license, as incompetech's FAQ (https://incompetech.com/music/royalty-free/fa
 Wallpaper
   Address:       https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wallpaper.mp3
   Downloaded as: Wallpaper.mp3, 8,804,339 bytes; on the site as assets/music/wallpaper.mp3
+  Its SHA-256:   9fa810e5193c88f1b360537366f210f16c2588106d5292f0659e9957fa274f96
+  Changed to:    96 kilobits a second, 8 dB quieter; 2,641,596 bytes
   Catalogue:     length 00:03:40; ISRC USUAN1100843; uploaded 2011-07-21; instruments Synths, Drum Kit, Guitar; feel Bouncy, Bright, Calming, Uplifting
   Its own tags:  title Wallpaper; artist Kevin MacLeod; year 2011
 
 Pinball Spring
   Address:       https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pinball%20Spring.mp3
   Downloaded as: Pinball Spring.mp3, 9,441,615 bytes; on the site as assets/music/pinball-spring.mp3
+  Its SHA-256:   481cb04facdc75769ec2ab30b5bf5016ce9949dbdb56930364630cc47eb012f2
+  Changed to:    96 kilobits a second, 7.7 dB quieter; 2,832,192 bytes
   Catalogue:     length 00:03:56; ISRC USUAN1100741; uploaded 2010-06-22; instruments Synths; feel Bouncy, Bright, Humorous, Uplifting
   Its own tags:  title Pinball Spring; artist Kevin MacLeod; year 2010
 
 Disco Lounge
   Address:       https://incompetech.com/music/royalty-free/mp3-royaltyfree/Disco%20Lounge.mp3
   Downloaded as: Disco Lounge.mp3, 10,220,639 bytes; on the site as assets/music/disco-lounge.mp3
+  Its SHA-256:   931877813688cff3b6bc2219a2a1992800b159a74fbf30365a03208f55eb1fab
+  Changed to:    96 kilobits a second, 6.4 dB quieter; 3,038,766 bytes
   Catalogue:     length 00:04:13; ISRC USUAN1100602; uploaded 2009-07-22; instruments Synths, Drum Kit, Vibraphone, Strings; feel Grooving, Relaxed
   Its own tags:  title Disco Lounge; artist Kevin MacLeod; year 2009
+
+Local Forecast - Elevator
+  Address:       https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast%20-%20Elevator.mp3
+  Downloaded as: Local Forecast - Elevator.mp3, 7,570,404 bytes; on the site as assets/music/local-forecast-elevator.mp3
+  Its SHA-256:   8c46b44e65324bc339fbbc3e770611d671f6c74a40f3ec8dd50332c082b25cc9
+  Changed to:    96 kilobits a second; 2,271,386 bytes
+  Catalogue:     length 00:03:09; ISRC USUAN1300012; uploaded 2013-02-02; instruments Piano, Bass, Drum Kit, Electric Piano, Flute, Trumpet, Percussion, Guitar; feel Bouncy, Bright, Grooving
+  Its own tags:  title Local Elevator - Elevator (incompetech's own slip); artist Kevin MacLeod; year 2013
+
+Itty Bitty 8 Bit
+  Address:       https://incompetech.com/music/royalty-free/mp3-royaltyfree/Itty%20Bitty%208%20Bit.mp3
+  Downloaded as: Itty Bitty 8 Bit.mp3, 7,755,086 bytes; on the site as assets/music/itty-bitty-8-bit.mp3
+  Its SHA-256:   abae7e4d020499466e3840643385c8ec608ba7bb8b62b16e1d9d7bda5e622416
+  Changed to:    96 kilobits a second, 7.3 dB quieter; 2,326,776 bytes
+  Catalogue:     length 00:03:14; ISRC USUAN1100764; uploaded 2010-10-26; instruments Synths, Percussion; feel Bouncy, Bright
+  Its own tags:  title Itty Bitty 8 Bit; artist Kevin MacLeod; year 2010
+
+Chipper Doodle v2
+  Address:       https://incompetech.com/music/royalty-free/mp3-royaltyfree/Chipper%20Doodle%20v2.mp3
+  Downloaded as: Chipper Doodle v2.mp3, 6,892,257 bytes; on the site as assets/music/chipper-doodle-v2.mp3
+  Its SHA-256:   addaad1315a5b1d3dd37ff22690941b1ca2575a7769d25fc2fa6e6b95a4d364a
+  Changed to:    96 kilobits a second, 6.5 dB quieter; 2,067,957 bytes
+  Catalogue:     length 00:02:52; ISRC USUAN1100855; uploaded 2011-09-25; instruments Synths, Percussion, Piano; feel Bouncy, Bright, Grooving, Uplifting
+  Its own tags:  title Chipper Doodle v2; artist Kevin MacLeod; year 2011
 
 Saved pages (SHA-256):
   https://incompetech.com/music/royalty-free/pieces.json, the catalogue each piece's page reads: 54802ad340562624b9d1c9c97aa9f005e2b9bf79001f8a1a07ed857e68b2164a

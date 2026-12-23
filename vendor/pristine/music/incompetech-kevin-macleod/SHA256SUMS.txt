@@ -1,4 +1,7 @@
-9fa810e5193c88f1b360537366f210f16c2588106d5292f0659e9957fa274f96  ../../../../assets/music/wallpaper.mp3
-481cb04facdc75769ec2ab30b5bf5016ce9949dbdb56930364630cc47eb012f2  ../../../../assets/music/pinball-spring.mp3
-931877813688cff3b6bc2219a2a1992800b159a74fbf30365a03208f55eb1fab  ../../../../assets/music/disco-lounge.mp3
-fe55dbf7a4c2bc37c0ce8d2070635f0811b84403541cae305e6a7a43afe17522  SOURCE.txt
+d60ed4cdaf733a92d4b97130bd8e5cd31ad690efbad7f510b4a1a6fdbb685ec5  ../../../../assets/music/wallpaper.mp3
+c2b12417a7d38f1fe464c957068cc71835decd93e7ede081768c9087fb3d335d  ../../../../assets/music/pinball-spring.mp3
+e16a1d95f96defb7d7e4938b103146e9c9a87c72c877bda5363ecbe8d22c4347  ../../../../assets/music/disco-lounge.mp3
+a68fe5253f3246f982e472564f33b45b30bc55d4f9d8c5147de89aa61e931193  ../../../../assets/music/local-forecast-elevator.mp3
+7154dcd5b91e24fb7589af65fc4b574d26aaa846f977e1e10298feed2d622ca3  ../../../../assets/music/itty-bitty-8-bit.mp3
+0fe842e400bf2bf842ec9aa5f9601dd7ea10f4c05278705ea0468104c8c4f31e  ../../../../assets/music/chipper-doodle-v2.mp3
+fc79d40e6cd8b9fcb41861d92ba05795fab1821fd1d81553ec1aa5e2ce3460ef  SOURCE.txt
