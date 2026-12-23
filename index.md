@@ -2,6 +2,7 @@
 layout: home
 title: Home
 list_title: Latest projects
+bubbles: true
 nav_icon: /assets/images/icons/nuvola/apps-kfm_home.png
 ---
 <section class="full">

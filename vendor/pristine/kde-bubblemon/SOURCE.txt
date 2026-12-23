@@ -1,0 +1,17 @@
+Bubblemon, a small KDE program from 2009 whose drawing gives the site its
+rising bubble. Fetched on 2026-12-22 inside
+https://download.kde.org/Attic/4.3.4/src/kdeplasma-addons-4.3.4.tar.bz2
+(SHA-256 02ccd5d0f566bf7046003ccec10a660405684c9b307d79f3a17ce77ef07ffeff),
+from applets/bubblemon/ and the archive's top folder. KDE's own repository
+holds the same drawing, byte for byte:
+https://invent.kde.org/plasma/kdeplasma-addons/-/tree/v4.3.4/applets/bubblemon
+
+License: the header of bubble.cpp says "Copyright 2009 by Trever Fischer" and
+offers the program under the GNU Library General Public License, version 2 or
+later. plasma-applet-bubblemon.desktop names the same author and says "GPL".
+bubble.svg names no license of its own. COPYING.LIB is the license text that
+ships in the archive (LGPL 2.1).
+
+The site's copy, assets/images/site/bubble.svg, is the part of the drawing
+named "bubble", with its two gradients and its blur and nothing redrawn. The
+license text is beside it as bubble-LICENSE.txt.

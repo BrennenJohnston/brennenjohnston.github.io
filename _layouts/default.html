@@ -4,6 +4,9 @@
   {%- include head.html -%}
 
   <body{% if page.scene %} class="scene-{{ page.scene }}"{% endif %}>
+    {%- if page.bubbles %}
+    <div class="bubbles" aria-hidden="true" hidden><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    {%- endif %}
 
     <a class="a11y-kb-only" href="#main">Skip to main content</a>
 
