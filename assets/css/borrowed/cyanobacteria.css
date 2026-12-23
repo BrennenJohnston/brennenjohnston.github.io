@@ -112,6 +112,8 @@
      backgrounds at 1280 and 1920 px, the lowest are 5.40:1 for normal text and 3.46:1 for large text.
    Added on 2026-12-23, approved by the owner: ledger line L123, the Secrets page's bubble wrap, after the round categories (L31), whose rule
      gives the bubbles their look. Each bubble is 58 px with its border, and its edge is at least 4.85:1 against the panel.
+   Added on 2026-12-23, approved by the owner: ledger line L124, before the Run box's rules, Show desktop. Its strip takes the page's glass and
+     edge. It floats from 1280 px, where 36 px are free between it and the page, and comes after the footer on narrower screens.
 */
 
 /* start light mode styling */
@@ -427,6 +429,26 @@ pre { overflow-x: auto; }
 @keyframes wanda-turn { 50% { scale: -1 1; } }
 @keyframes wanda-bob { from { transform: translateY(-14px); } to { transform: translateY(14px); } }
 @keyframes wanda-tail { to { transform: translateX(-100%); } }
+/* Show desktop (L124): a thin strip of glass at the corner, in a 44px button. Its name shows while the page is hidden, and is the way back. 16px from the edge, as some scroll bars float over the page there */
+.desktop-corner { display: flex; justify-content: flex-end; }
+#desktop-button { right: 16px; bottom: 0; min-width: 44px; min-height: 44px; outline-offset: -3px; }
+#desktop-button:focus-visible { box-shadow: inset 0 0 0 5px var(--w7-el-c); }
+body:not(.show-desktop) #desktop-button { padding: 0; border: 0; background: none; }
+body:not(.show-desktop) #desktop-button:not(:focus-visible) { box-shadow: none; }
+body:not(.show-desktop) #desktop-button::before { left: auto; right: 0; width: 15px; box-sizing: border-box; opacity: 1; border: var(--edge); border-radius: 4px; background: linear-gradient(rgba(255,255,255,0.55), rgba(255,255,255,0.1) 50%), var(--frame); box-shadow: inset 0 0 0 1px rgba(255,255,255,0.9); }
+body:not(.show-desktop) #desktop-button:hover::before { background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.4) 50%), var(--frame); }
+body:not(.show-desktop) #desktop-button::after { display: none; }
+@media (scripting: enabled) {
+	.desktop-corner { min-height: 44px; }
+}
+@media (min-width: 80rem) {
+	.desktop-corner { min-height: 0; }
+	#desktop-button { position: fixed; }
+}
+@media screen {
+	.show-desktop > :not(.bubbles, .wanda) { visibility: hidden; }
+	.show-desktop #desktop-button { position: fixed; visibility: visible; }
+}
 /* the Run box and its answers (L121) */
 .run-box p:first-child { display: flex; flex-wrap: wrap; gap: 8px; }
 .run-box label { flex-basis: 100%; font-weight: 700; }

@@ -23,6 +23,7 @@ const SAID = {
 };
 const FISH_BUTTON = { free: 'Free the fish', back: 'Call Wanda back' };
 const WRAP_BUTTON = { next: 'Pop the next one', fresh: 'Get a new sheet' };
+const DESKTOP_BUTTON = { show: 'Show desktop', back: 'Bring the page back' };
 const SECRETS = new Map([
   ['free the fish', () => _setFish(true)],
   ['pop', _openWrap],
@@ -144,6 +145,37 @@ function _installWrap() {
   open.hidden = false;
 }
 
+function _installDesktop() {
+  const button = document.getElementById('desktop-button');
+  if (!button) return;
+  const label = button.querySelector('span');
+  const open = document.getElementById('desktop-open');
+  let opener = null;
+  const show = (from) => {
+    opener = from;
+    document.body.classList.add('show-desktop');
+    label.textContent = DESKTOP_BUTTON.back;
+    label.classList.remove('a11y-sr-only');
+    button.title = '';
+    button.focus({ preventScroll: true });
+  };
+  const back = () => {
+    document.body.classList.remove('show-desktop');
+    label.textContent = DESKTOP_BUTTON.show;
+    label.classList.add('a11y-sr-only');
+    button.title = DESKTOP_BUTTON.show;
+    opener.focus({ preventScroll: true });
+    opener = null;
+  };
+  button.addEventListener('click', () => (opener ? back() : show(button)));
+  open?.addEventListener('click', () => show(open));
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && opener) back();
+  });
+  button.hidden = false;
+  if (open) open.hidden = false;
+}
+
 function _installRunBox() {
   const box = document.getElementById('run-box');
   if (!box) return;
@@ -165,6 +197,7 @@ function _installRunBox() {
 
 _useFish(_savedFish());
 _installRunBox();
+_installDesktop();
 window.addEventListener('pageshow', (event) => {
   if (event.persisted) _useFish(_savedFish());
 });
