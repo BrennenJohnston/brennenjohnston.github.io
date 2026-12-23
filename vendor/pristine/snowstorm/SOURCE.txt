@@ -1,0 +1,9 @@
+Snowstorm 1.44 by Scott Schiller, a script that makes a web page snow. Fetched
+on 2026-12-22 from https://github.com/scottschiller/Snowstorm, where commit
+fed446de38004799e35ee8e4b1834700348f3132 holds the same two files.
+
+License: BSD, license.txt. The script's own first lines name it too.
+
+The site's copies are assets/js/borrowed/snowstorm.js and, beside it,
+snowstorm-LICENSE.txt, both unchanged. assets/js/secrets.js fetches the script
+only when someone asks for snow, and sets how many flakes fall and how fast.

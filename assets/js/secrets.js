@@ -6,6 +6,7 @@
 import { motionIsOn } from './motion.js';
 
 const STORAGE_KEY_FISH = 'fish';
+const STORAGE_KEY_SNOW = 'snow';
 const BUBBLES = 20;
 const WIDE = window.matchMedia('(min-width: 75rem)');
 const SAID = {
@@ -20,32 +21,45 @@ const SAID = {
   wrap: `Here is some bubble wrap, with ${BUBBLES} bubbles to pop.`,
   popped: `All ${BUBBLES} popped!`,
   away: 'The bubble wrap is put away.',
+  snowing: 'It is snowing behind every page, until you stop it.',
+  snowStill: 'The snow waits while Motion is off. Turn Motion on and it falls.',
+  snowNarrow: 'It only snows on wide screens, so the sky stays clear here.',
+  snowStopped: 'The snow has stopped.',
+  snowFailed: 'The snow could not load. Check your connection and try again.',
 };
 const FISH_BUTTON = { free: 'Free the fish', back: 'Call Wanda back' };
 const WRAP_BUTTON = { next: 'Pop the next one', fresh: 'Get a new sheet' };
 const DESKTOP_BUTTON = { show: 'Show desktop', back: 'Bring the page back' };
+const SNOW_BUTTON = { start: 'Let it snow', stop: 'Stop the snow' };
+const SNOW_FLAKES = 80;
+const SNOW_STEP_MS = 33;
 const SECRETS = new Map([
   ['free the fish', () => _setFish(true)],
   ['pop', _openWrap],
+  ['let it snow', () => _setSnow(true)],
 ]);
 
 let _fishFree = false;
+let _snowOn = false;
+let _snowReady = null;
+let _snowFalling = false;
+let _snowedAt = 0;
 
-function _savedFish() {
+function _isSaved(key) {
   try {
-    return localStorage.getItem(STORAGE_KEY_FISH) === 'free';
+    return localStorage.getItem(key) !== null;
   } catch (error) {
-    console.warn('[Secrets] Could not read whether the fish is free:', error);
+    console.warn('[Secrets] Could not read a saved secret:', error);
     return false;
   }
 }
 
-function _saveFish(free) {
+function _save(key, value) {
   try {
-    if (free) localStorage.setItem(STORAGE_KEY_FISH, 'free');
-    else localStorage.removeItem(STORAGE_KEY_FISH);
+    if (value) localStorage.setItem(key, value);
+    else localStorage.removeItem(key);
   } catch (error) {
-    console.warn('[Secrets] Could not save whether the fish is free:', error);
+    console.warn('[Secrets] Could not save a secret:', error);
   }
 }
 
@@ -75,10 +89,115 @@ function _say(text) {
 
 function _setFish(free) {
   _useFish(free);
-  _saveFish(free);
+  _save(STORAGE_KEY_FISH, free ? 'free' : null);
   if (!free) _say(SAID.back);
   else if (!WIDE.matches) _say(SAID.narrow);
   else _say(motionIsOn() ? SAID.freed : SAID.still);
+}
+
+// Snowstorm is a script from 2003 that sets its names on the window, so it is
+// fetched only once snow is due.
+function _loadSnow() {
+  _snowReady ??= new Promise((resolve, reject) => {
+    const script = document.createElement('script');
+    script.src = new URL('./borrowed/snowstorm.js', import.meta.url);
+    script.addEventListener('load', () => {
+      _makeSnow(window.snowStorm);
+      resolve();
+    });
+    script.addEventListener('error', () => {
+      _snowReady = null;
+      script.remove();
+      reject(new Error('snowstorm.js did not load'));
+    });
+    document.head.append(script);
+  });
+  return _snowReady;
+}
+
+function _makeSnow(storm) {
+  const layer = document.createElement('div');
+  layer.className = 'snow';
+  layer.setAttribute('aria-hidden', 'true');
+  document.body.prepend(layer);
+  Object.assign(storm, {
+    targetElement: layer,
+    flakeBottom: layer.offsetHeight,
+    flakesMax: SNOW_FLAKES,
+    flakesMaxActive: SNOW_FLAKES,
+    followMouse: false,
+    freezeOnBlur: false,
+  });
+  storm.start();
+  // Its own timer runs faster on a faster screen, so _snowStep takes over.
+  storm.freeze();
+  for (const flake of storm.flakes) {
+    // Its own wind can cross the window in 4 seconds. This is a light one.
+    flake.setVelocities = () => {
+      flake.vX = 0.2 + Math.random() * 0.4;
+      flake.vY = 0.6 + Math.random() * 0.6;
+    };
+    flake.setVelocities();
+    flake.y = Math.random() * layer.offsetHeight;
+    flake.refresh();
+  }
+}
+
+function _fitSnow() {
+  if (!_snowFalling) return;
+  const layer = document.querySelector('.snow');
+  window.snowStorm.flakeBottom = layer.offsetHeight;
+  window.snowStorm.resizeHandler();
+}
+
+function _snowStep(now) {
+  if (document.querySelector('.snow').hidden) {
+    _snowFalling = false;
+    return;
+  }
+  // The 2 ms let a 60 Hz screen take every second frame.
+  if (now - _snowedAt >= SNOW_STEP_MS - 2) {
+    _snowedAt = now;
+    window.snowStorm.snow();
+  }
+  requestAnimationFrame(_snowStep);
+}
+
+const _snowMayFall = () => _snowOn && motionIsOn() && WIDE.matches;
+
+async function _useSnow(on) {
+  _snowOn = on;
+  const stop = document.getElementById('run-snow');
+  if (stop) stop.hidden = !on;
+  for (const button of document.querySelectorAll('.snow-button')) {
+    button.textContent = on ? SNOW_BUTTON.stop : SNOW_BUTTON.start;
+  }
+  if (_snowMayFall()) await _loadSnow();
+  const layer = document.querySelector('.snow');
+  if (!layer) return;
+  layer.hidden = !_snowMayFall();
+  if (layer.hidden || _snowFalling) return;
+  _snowFalling = true;
+  _fitSnow();
+  requestAnimationFrame(_snowStep);
+}
+
+async function _setSnow(on) {
+  _save(STORAGE_KEY_SNOW, on ? 'falling' : null);
+  try {
+    await _useSnow(on);
+  } catch (error) {
+    console.warn('[Secrets] No snow:', error);
+    _say(SAID.snowFailed);
+    return;
+  }
+  if (!on) _say(SAID.snowStopped);
+  else if (!WIDE.matches) _say(SAID.snowNarrow);
+  else _say(motionIsOn() ? SAID.snowing : SAID.snowStill);
+}
+
+function _keepSnow(on = _snowOn) {
+  _useSnow(on).catch((error) => console.warn('[Secrets] No snow:', error));
 }
 
 const _bubbles = () => [...document.querySelectorAll('#bubble-wrap div button')];
@@ -188,16 +307,32 @@ function _installRunBox() {
     else _say(word ? SAID.unknown : SAID.empty);
   });
   for (const button of document.querySelectorAll('.fish-button')) {
-    button.addEventListener('click', () => _setFish(!_fishFree));
+    button.addEventListener('click', () => {
+      _setFish(!_fishFree);
+      if (button.closest('[hidden]')) field.focus();
+    });
+    button.hidden = false;
+  }
+  for (const button of document.querySelectorAll('.snow-button')) {
+    button.addEventListener('click', () => {
+      _setSnow(!_snowOn);
+      if (button.closest('[hidden]')) field.focus();
+    });
     button.hidden = false;
   }
   _installWrap();
   box.hidden = false;
 }
 
-_useFish(_savedFish());
+_useFish(_isSaved(STORAGE_KEY_FISH));
+_keepSnow(_isSaved(STORAGE_KEY_SNOW));
 _installRunBox();
 _installDesktop();
+document.addEventListener('motionchange', () => _keepSnow());
+WIDE.addEventListener('change', () => _keepSnow());
+window.addEventListener('resize', _fitSnow);
 window.addEventListener('pageshow', (event) => {
-  if (event.persisted) _useFish(_savedFish());
+  if (!event.persisted) return;
+  _useFish(_isSaved(STORAGE_KEY_FISH));
+  _keepSnow(_isSaved(STORAGE_KEY_SNOW));
 });
