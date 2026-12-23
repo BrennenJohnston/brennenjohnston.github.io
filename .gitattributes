@@ -9,5 +9,5 @@ assets/images/icons/** -text
 # The same holds for the sound files in assets/sounds/ and the license texts
 # beside them.
 assets/sounds/** -text
-# And for the borrowed script in assets/js/borrowed/ and its license.
+# And for the borrowed scripts in assets/js/borrowed/ and their licenses.
 assets/js/borrowed/** -text
