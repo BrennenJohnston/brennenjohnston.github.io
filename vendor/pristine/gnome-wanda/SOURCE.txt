@@ -1,0 +1,11 @@
+Wanda, the fish of GNOME's panel, from 2009. Fetched on 2026-12-22 inside
+https://download.gnome.org/sources/gnome-panel/2.28/gnome-panel-2.28.0.tar.bz2
+(SHA-256 c1168c0c8f84692002557d60870c782f4831635080d2c52cd2a3665fb7718465).
+
+License: wanda.svg names GPL 2.0 in its own metadata, with Ulisse Perusin as
+its creator and Lapo Calamandrei and Jakub Steiner as contributors. COPYING is
+the license text that ships in the archive.
+
+The site's copy, assets/images/site/wanda.svg, is the first of the drawing's
+eight frames, with its gradients and blurs and nothing redrawn, without the
+blue strip behind it. The license text is beside it as wanda-LICENSE.txt.
