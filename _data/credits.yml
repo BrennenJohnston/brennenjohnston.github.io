@@ -63,6 +63,11 @@
   url: "https://download.gnome.org/sources/gnome-panel/2.28/"
   license: "GNU GPL 2"
   where: "the page not found, and one of the secrets"
+- author: "Scott Schiller"
+  piece: "Snowstorm, a script that has made web pages snow since 2003"
+  url: "https://github.com/scottschiller/Snowstorm"
+  license: "BSD"
+  where: "one of the secrets"
 - author: "The Any Browser campaign"
   piece: 'the badge "Viewable With Any Browser", online since at least 2000'
   url: "https://anybrowser.org/campaign/abgraphics.html"

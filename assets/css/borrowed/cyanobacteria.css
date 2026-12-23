@@ -114,6 +114,9 @@
      gives the bubbles their look. Each bubble is 58 px with its border, and its edge is at least 4.85:1 against the panel.
    Added on 2026-12-23, approved by the owner: ledger line L124, before the Run box's rules, Show desktop. Its strip takes the page's glass and
      edge. It floats from 1280 px, where 36 px are free between it and the page, and comes after the footer on narrower screens.
+   Added on 2026-12-23, approved by the owner: ledger line L125, after the fish's rules, the snow. Its flakes pass behind words too: with a still
+     flake of the largest size every 16 px, on all six backgrounds at 1280 and 1920 px, the lowest are 5.39:1 for normal text and 3.32:1 for
+     large text.
 */
 
 /* start light mode styling */
@@ -406,9 +409,9 @@ pre { overflow-x: auto; }
 }
 #motion-switch { margin-top: 6px; }
 @media not all and (min-width: 75rem) {
-	#motion-switch, .bubbles, .wanda { display: none; }
+	#motion-switch, .bubbles, .wanda, .snow { display: none; }
 }
-.bubbles, .wanda { --side: calc((100vw - 68rem) / 2); position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.bubbles, .wanda, .snow { --side: calc((100vw - 68rem) / 2); position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
 .bubbles span { --size: calc(var(--big) + var(--side) * 0.08); position: absolute; top: 100%; left: calc(var(--side) * var(--at) - var(--size) / 2); width: var(--size); height: var(--size); background: url(/assets/images/site/bubble.svg) center / contain no-repeat; animation: bubble-rise var(--time) linear var(--begun) infinite, bubble-sway 7s ease-in-out var(--begun) infinite alternate; }
 .bubbles span:nth-child(even) { left: calc(100% - var(--side) * var(--at) - var(--size) / 2); }
 .bubbles span:nth-child(1) { --at: 0.25; --big: 34px; --time: 38s; --begun: -5s; }
@@ -429,6 +432,9 @@ pre { overflow-x: auto; }
 @keyframes wanda-turn { 50% { scale: -1 1; } }
 @keyframes wanda-bob { from { transform: translateY(-14px); } to { transform: translateY(14px); } }
 @keyframes wanda-tail { to { transform: translateX(-100%); } }
+/* the snow (L125): Snowstorm makes and places the flakes. With blurred glass in front of them, Firefox slows to about 5 frames a second, so the glass is clear while it snows */
+.snow div { scale: 2; text-shadow: none; }
+body:has(> .snow:not([hidden])) .window.glass::after { -webkit-backdrop-filter: none; backdrop-filter: none; }
 /* Show desktop (L124): a thin strip of glass at the corner, in a 44px button. Its name shows while the page is hidden, and is the way back. 16px from the edge, as some scroll bars float over the page there */
 .desktop-corner { display: flex; justify-content: flex-end; }
 #desktop-button { right: 16px; bottom: 0; min-width: 44px; min-height: 44px; outline-offset: -3px; }
@@ -446,7 +452,7 @@ body:not(.show-desktop) #desktop-button::after { display: none; }
 	#desktop-button { position: fixed; }
 }
 @media screen {
-	.show-desktop > :not(.bubbles, .wanda) { visibility: hidden; }
+	.show-desktop > :not(.bubbles, .wanda, .snow) { visibility: hidden; }
 	.show-desktop #desktop-button { position: fixed; visibility: visible; }
 }
 /* the Run box and its answers (L121) */

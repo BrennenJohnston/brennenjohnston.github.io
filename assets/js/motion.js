@@ -57,6 +57,7 @@ function _useMotion(on) {
   for (const layer of document.querySelectorAll('.bubbles, .wanda')) {
     layer.hidden = !on;
   }
+  document.dispatchEvent(new Event('motionchange'));
   const button = document.getElementById('motion-switch');
   if (!button) return;
   button.querySelector('span').textContent = on
