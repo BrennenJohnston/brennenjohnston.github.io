@@ -24,7 +24,7 @@
      the .loader and .spinner rules (2);
      the tab rules (12);
      the text input and textarea rules (5);
-     the .tree-view rules (11);
+     the .tree-view rules (11; six came back on 2026-12-22, see the end of this note);
      the link and text style rules (a, .instruction, .header) (8);
      the window footer rules (.window footer, .window-footer) (2);
      the .window.is-bright rules (3);
@@ -73,6 +73,10 @@
      two tracks), and the five :root variables they use (--w7-sdt-w, --w7-sdt-h, --w7-sdt-icon, --w7-sdt-icon-h, --w7-sdt-icon-a) in a :root block of
      their own, just before the more-contrast block. Left out: the slider's :focus-visible rule (1px dotted #000; the player's sliders take the links'
      focus ring from cyanobacteria.css), and the .has-box-indicator, :disabled and .is-vertical rules.
+   Restored on 2026-12-22, approved by the owner: six of the tree view rules deleted above, for the site map (ul.tree-view, its li and ul, and the
+     three .has-connector rules), and the two :root variables they use (--w7-tvb-size, --w7-tv-left), at the end of the file. Changed values: the
+     dotted lines from #000 to #fff, and from var(--w7-tvb-size) to 22px where they meet a row, as the rows here are at least 44px tall. Left out:
+     the link color rule, and the .has-container and .has-collapse-button rules.
 */
 :root{--w7-font:500 1.0625rem "M PLUS Rounded 1c", sans-serif;
 --w7-surface:rgba(3,97,174,0.9);
@@ -246,3 +250,29 @@ box-sizing:border-box;
 height:3px;
 width:100%}
 @media (prefers-contrast: more){:root{--w7-w-bg:rgba(3,97,174,1);--w7-surface:rgba(3,97,174,1);--w7-w-grad:linear-gradient(transparent,transparent),var(--w7-w-bg);--w7-w-glass:none}.window:before{background:var(--w7-w-grad)}}
+
+/* the tree view, for the site map */
+:root{--w7-tvb-size:8px;
+--w7-tv-left:20px}
+ul.tree-view{display:block;
+font:var(--w7-font);
+margin:0;
+padding:6px 6px 6px var(--w7-tv-left)}
+ul.tree-view li{list-style-type:none;
+margin-top:4px;
+position:relative}
+ul.tree-view ul{margin-top:4px;
+padding-left:var(--w7-tv-left)}
+ul.tree-view.has-connector ul{position:relative}
+ul.tree-view.has-connector ul:before{border-left:1px dotted #fff;
+content:"";
+height:calc(100% - 22px);
+left:var(--w7-tvb-size);
+position:absolute;
+top:0}
+ul.tree-view.has-connector ul li:before{border-bottom:1px dotted #fff;
+content:"";
+position:absolute;
+right:calc(100% + var(--w7-tvb-size)/4);
+top:22px;
+width:calc(var(--w7-tv-left)/2)}

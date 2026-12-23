@@ -155,6 +155,8 @@ The project photographs are my own; the two symposium photographs on the collabo
 | L114 | Gives each section its own background | `_config.yml`, `_layouts/default.html`, `assets/css/borrowed/cyanobacteria.css` |
 | L115 | The Motion switch, hidden until its script runs and left out on narrow screens, where nothing moves. It starts by the same rule as the sounds and keeps a choice only when it differs from what the device asks for | `assets/js/motion.js`, `_includes/head.html`, `_includes/header.html`, `assets/css/borrowed/cyanobacteria.css` |
 | L116 | Bubbles that rise beside the home page and the Resource Hub on wide screens while motion is on, never behind words and never on paper | `_layouts/default.html`, `index.md`, `resources.md`, `assets/css/borrowed/cyanobacteria.css`, `assets/css/print.css` |
+| L117 | The icon in the browser's tab, in two sizes | `_includes/head.html` |
+| L118 | The site map: every page as a tree of folders that lists new projects and categories by itself, its link in the footer, and its icons in line with the words | `site-map.md`, `_includes/footer.html`, `assets/css/borrowed/cyanobacteria.css` |
 
 The missing numbers were never needed in the site: licensed pieces covered L2, L6 and L7, L3 and L5 were dropped, and L8 was a one-off script outside the site. L19 to L31 came in a second pass, after I tested the first version and wanted the light glass and the arrangement of the site I took inspiration from back without losing the accessibility work. L32 to L36 are 18 condition and loop lines the project templates have had since July 2026, before this ledger began; I approved them as they stand. L37 came with the Tactile Map guide page. L38 to L82 came with the sounds in November 2026. L97 to L100 came from a check with the NVDA screen reader in November 2026. L101 to L103 came with the music player's volume the same month. L104 to L107 came with the print layout in December 2026. L108 came with a fix for narrow screens the same month. L109 to L111 came with the phone layout, also that month. The sound script is cut down from one I wrote for the OpenSCAD Assistive Forge; the lines it shares with that project are my own and have no numbers, and the numbered lines are the ones written or reshaped for this site.
 
@@ -173,6 +175,7 @@ The missing numbers were never needed in the site: licensed pieces covered L2, L
 ├── accessibility.md       # Accessibility statement (/accessibility/)
 ├── credits.md             # Credits: every borrowed piece and its author (/credits/)
 ├── sounds.md              # Every sound: when it plays, why, and who recorded it (/sounds/)
+├── site-map.md            # Every page as a tree of folders (/site-map/)
 ├── 404.html               # Page-not-found page
 ├── _projects/             # ONE FILE PER DEVICE: this is where projects live
 ├── projects/category/     # One stub per category (/projects/category/<name>/)

@@ -1,0 +1,8 @@
+Each file here is taken, unchanged, from the Nuvola 1.0 archive already
+kept in this repository at vendor/pristine/nuvola/nuvola-1.0.tar.gz. Its
+author, license and the license texts are in vendor/pristine/nuvola/.
+Added on 2026-12-22 for the browser tab and the site map.
+
+apps-kcontrol-32.png: nuvola/32x32/apps/kcontrol.png, for the browser tab
+apps-kcontrol.png: nuvola/128x128/apps/kcontrol.png, for places that show the tab icon larger
+mimetypes-html.png: nuvola/48x48/mimetypes/html.png, for the pages on the site map

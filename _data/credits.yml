@@ -52,7 +52,7 @@
   piece: "the icons, Nuvola"
   url: "http://web.archive.org/web/20090831103737/http://www.icon-king.com/projects/nuvola/"
   license: "GNU LGPL 2.1"
-  where: "the nav on every page, and the category links on the home page"
+  where: "the nav and the browser tab on every page, the site map, and the category links on the home page"
 - author: "Trever Fischer"
   piece: "the rising bubble, from the drawing of KDE's Bubblemon, 2009"
   url: "https://invent.kde.org/plasma/kdeplasma-addons/-/tree/v4.3.4/applets/bubblemon"
