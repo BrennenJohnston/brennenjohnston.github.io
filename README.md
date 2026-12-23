@@ -2,7 +2,7 @@
 
 A free, accessible static website showcasing open-source 3D-printed assistive technology by Brennen Johnston, lead of WATAP's 3D Printed Assistive Technology Program. The site presents ready-to-print devices, works in progress seeking collaboration, and completed custom builds, plus a curated hub of assistive technology maker resources.
 
-Built with [Jekyll](https://jekyllrb.com/) and hosted for free on GitHub Pages. There is one small script, for optional sounds and a music player; there is no build pipeline to maintain and no framework: adding a project is just adding one Markdown file.
+Built with [Jekyll](https://jekyllrb.com/) and hosted for free on GitHub Pages. There are two small scripts, for optional sounds, a music player and a Motion switch; there is no build pipeline to maintain and no framework: adding a project is just adding one Markdown file.
 
 ## Adding or editing projects
 
@@ -35,6 +35,7 @@ The look of this site is a collage of pieces other people made and shared under 
 | The notes of the switch's tune, [Canon per 3 Violini e Basso](https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=2047), Pachelbel, typeset by Michael Fischer v. Mollard | Mutopia Project | CC BY 4.0 |
 | The music player's three pieces, [Wallpaper, Pinball Spring and Disco Lounge](https://incompetech.com/music/royalty-free/) | Kevin MacLeod (incompetech.com) | CC BY 4.0 |
 | The music player's icons, from [Nuvola](http://web.archive.org/web/20090831103737/http://www.icon-king.com/projects/nuvola/) | David Vignoni | GNU LGPL 2.1 |
+| The rising bubble, from the drawing of KDE's [Bubblemon](https://invent.kde.org/plasma/kdeplasma-addons/-/tree/v4.3.4/applets/bubblemon) | Trever Fischer | GNU LGPL 2 or later |
 
 The project photographs are my own; the two symposium photographs on the collaborations page are KEMi's. Every page's footer links to the Credits page (`credits.md`, published at /credits/), which names each author and lists every piece with its license.
 
@@ -152,6 +153,8 @@ The project photographs are my own; the two symposium photographs on the collabo
 | L112 | Puts the newest project's tile across the width, with its photo beside its words where there is room | `assets/css/borrowed/cyanobacteria.css` |
 | L113 | A dark glow and a larger, bolder size that keep the music player's titles, the "Menu" link and the site's title readable on the light glass | `assets/css/borrowed/cyanobacteria.css` |
 | L114 | Gives each section its own background | `_config.yml`, `_layouts/default.html`, `assets/css/borrowed/cyanobacteria.css` |
+| L115 | The Motion switch, hidden until its script runs and left out on narrow screens, where nothing moves. It starts by the same rule as the sounds and keeps a choice only when it differs from what the device asks for | `assets/js/motion.js`, `_includes/head.html`, `_includes/header.html`, `assets/css/borrowed/cyanobacteria.css` |
+| L116 | Bubbles that rise beside the home page and the Resource Hub on wide screens while motion is on, never behind words and never on paper | `_layouts/default.html`, `index.md`, `resources.md`, `assets/css/borrowed/cyanobacteria.css`, `assets/css/print.css` |
 
 The missing numbers were never needed in the site: licensed pieces covered L2, L6 and L7, L3 and L5 were dropped, and L8 was a one-off script outside the site. L19 to L31 came in a second pass, after I tested the first version and wanted the light glass and the arrangement of the site I took inspiration from back without losing the accessibility work. L32 to L36 are 18 condition and loop lines the project templates have had since July 2026, before this ledger began; I approved them as they stand. L37 came with the Tactile Map guide page. L38 to L82 came with the sounds in November 2026. L97 to L100 came from a check with the NVDA screen reader in November 2026. L101 to L103 came with the music player's volume the same month. L104 to L107 came with the print layout in December 2026. L108 came with a fix for narrow screens the same month. L109 to L111 came with the phone layout, also that month. The sound script is cut down from one I wrote for the OpenSCAD Assistive Forge; the lines it shares with that project are my own and have no numbers, and the numbered lines are the ones written or reshaped for this site.
 
@@ -185,13 +188,14 @@ The missing numbers were never needed in the site: licensed pieces covered L2, L
     ├── css/print.css      # What a page looks like on paper
     ├── css/borrowed/      # The adapted stylesheets: 7.css, Cyanobacteria, a11y-boilerplate
     ├── fonts/             # M PLUS Rounded 1c, self-hosted, with its license
-    ├── js/sound.js        # The one script: optional sounds and their switch
+    ├── js/sound.js        # Optional sounds, their switch and the music player
+    ├── js/motion.js       # The Motion switch
     ├── sounds/            # The sound files, with their notice, licenses and captions
     ├── docs/              # PDFs (tactile map guide)
     └── images/
         ├── icons/nuvola/  # Nuvola icons, with their license
         ├── collaborations/   # The two KEMi symposium photographs
-        ├── site/          # The wallpapers, and the Bubble Rain one's edit settings
+        ├── site/          # The wallpapers, the Bubble Rain one's edit settings, and the bubble with its license
         └── projects/<slug>/   # Photos, one folder per project
 ```
 
@@ -202,7 +206,7 @@ drift apart in two places.
 
 ## Accessibility
 
-The site targets WCAG 2.2 AA: semantic HTML with landmarks and a skip link, one `h1` per page, alt text on every meaningful image, each project's status written out in words, 4.5:1+ text contrast and 3:1+ for borders and outlines (measured on the rendered pages and over the lightest and darkest parts of the wallpaper photograph), 44px+ targets for every link or button that stands on its own, a 3px white focus ring with a black halo, glass that turns opaque when the reader asks for more contrast, box borders and a system focus ring that stay visible in Windows High Contrast Mode, text of at least 17px at weight 500, reflow down to 320px (400% zoom), and nothing that moves.
+The site targets WCAG 2.2 AA: semantic HTML with landmarks and a skip link, one `h1` per page, alt text on every meaningful image, each project's status written out in words, 4.5:1+ text contrast and 3:1+ for borders and outlines (measured on the rendered pages and over the lightest and darkest parts of the wallpaper photograph), 44px+ targets for every link or button that stands on its own, a 3px white focus ring with a black halo, glass that turns opaque when the reader asks for more contrast, box borders and a system focus ring that stay visible in Windows High Contrast Mode, text of at least 17px at weight 500, reflow down to 320px (400% zoom), and motion only beside the words on wide screens, with a switch that stops it.
 
 The published statement, including known exceptions, is at [/accessibility/](accessibility.md).
 

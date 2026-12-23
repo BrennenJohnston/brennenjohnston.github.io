@@ -102,6 +102,9 @@
    Added on 2026-12-22, approved by the owner: ledger line L114, each section's own background. The wallpaper's address became a token,
      --wallpaper, beside --behind-photo, and after the body rule each section's class sets both: the picture and its average color.
      Measured at 1280, 1920 and 412 px, with the lowest 5.40:1 for normal text, 3.64:1 for large text and 3.09:1 for box edges.
+   Added on 2026-12-22, approved by the owner: ledger lines L115 and L116, after the held space (L95), the Motion switch's own space, and the
+     layer of bubbles that rises beside the page. Both are left out under 1200 px, where the page fills the width. At 1200, 1280 and 1920 px no
+     words are in a bubble's path. The bubbles' layer is a direct child of the body, behind everything else, and shows only while motion is on.
 */
 
 /* start light mode styling */
@@ -388,6 +391,27 @@ pre { overflow-x: auto; }
 	#sounds-switch[hidden] { display: inline-block; visibility: hidden; }
 	.music-mini #music-deck[hidden] { display: block; visibility: hidden; }
 }
+/* the Motion switch (L115), taken out where nothing moves, and its bubbles (L116), which rise beside the page and behind its edge */
+@media (min-width: 75rem) and (scripting: enabled) {
+	#motion-switch[hidden] { display: inline-block; visibility: hidden; }
+}
+#motion-switch { margin-top: 6px; }
+@media not all and (min-width: 75rem) {
+	#motion-switch, .bubbles { display: none; }
+}
+.bubbles { --side: calc((100vw - 68rem) / 2); position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.bubbles span { --size: calc(var(--big) + var(--side) * 0.08); position: absolute; top: 100%; left: calc(var(--side) * var(--at) - var(--size) / 2); width: var(--size); height: var(--size); background: url(/assets/images/site/bubble.svg) center / contain no-repeat; animation: bubble-rise var(--time) linear var(--begun) infinite, bubble-sway 7s ease-in-out var(--begun) infinite alternate; }
+.bubbles span:nth-child(even) { left: calc(100% - var(--side) * var(--at) - var(--size) / 2); }
+.bubbles span:nth-child(1) { --at: 0.25; --big: 34px; --time: 38s; --begun: -5s; }
+.bubbles span:nth-child(2) { --at: 0.4; --big: 46px; --time: 44s; --begun: -31s; }
+.bubbles span:nth-child(3) { --at: 0.6; --big: 18px; --time: 30s; --begun: -21s; }
+.bubbles span:nth-child(4) { --at: 0.7; --big: 24px; --time: 33s; --begun: -8s; }
+.bubbles span:nth-child(5) { --at: 0.8; --big: 54px; --time: 48s; --begun: -34s; }
+.bubbles span:nth-child(6) { --at: 0.95; --big: 36px; --time: 40s; --begun: -20s; }
+.bubbles span:nth-child(7) { --at: 0.4; --big: 26px; --time: 35s; --begun: -14s; }
+.bubbles span:nth-child(8) { --at: 0.2; --big: 20px; --time: 31s; --begun: -27s; }
+@keyframes bubble-rise { to { translate: 0 calc(-100vh - 100%); } }
+@keyframes bubble-sway { from { transform: translateX(-6px); } to { transform: translateX(6px); } }
 .title-bar-text h1, .title-bar-text h2, .title-bar-text h3 { font-weight: 700; }
 .title-bar-text h3 { font-size: 1.1875rem; }
 .window-body { border-radius: 8px; }

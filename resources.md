@@ -3,6 +3,7 @@ layout: page
 title: Resource Hub
 nav_icon: /assets/images/icons/nuvola/apps-bookcase.png
 permalink: /resources/
+bubbles: true
 ---
 Here is my curated list of DIY (do it yourself) assistive technology resources and maker communities.
 

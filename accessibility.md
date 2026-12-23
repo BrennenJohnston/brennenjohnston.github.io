@@ -36,7 +36,7 @@ I try to respond to accessibility feedback within five business days.
 
 This site is designed to be compatible with current versions of Chrome, Edge, Firefox, and Safari on desktop and mobile, used with the screen readers, screen magnifiers, refreshable braille displays, speech input, and switch access built into or commonly used with those platforms.
 
-The site is plain HTML and CSS. One small script adds optional sounds and a music player; every page works the same without it, and content stays readable at 400% zoom and with a user stylesheet applied.
+The site is plain HTML and CSS. Two small scripts add optional sounds, a music player and the Motion switch; every page works the same without them, and content stays readable at 400% zoom and with a user stylesheet applied.
 
 ## Sound
 
@@ -45,6 +45,10 @@ This site plays short sounds when you press a button or a link, point at a butto
 Moving keyboard focus makes no sound, so the site does not talk over a screen reader, and nothing is told by sound alone. The [sounds page]({{ '/sounds/' | relative_url }}) lists every sound, when it plays, and what you get without it.
 
 Every page also has a small music player under the menu; nothing plays until you press Play, and it can pop out into a small window of its own. Its buttons and sliders work with a keyboard and a screen reader, and turning sounds off pauses it.
+
+## Motion
+
+On wide screens, a few small bubbles rise slowly beside the page on the home page and the Resource Hub. They never pass behind words, and screen readers skip them. The switch under the Sounds switch, "Motion: on" or "Motion: off", stops them, and your choice is kept on your device. Motion starts off when your device asks for reduced motion or more contrast, or uses a Windows contrast theme.
 
 ## Technical specifications
 
