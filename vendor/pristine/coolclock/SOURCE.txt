@@ -1,0 +1,10 @@
+CoolClock by Simon Baird, a script that draws a clock's face. Fetched on
+2026-12-22 from https://github.com/simonbaird/CoolClock, where commit
+6d9c3bf239548ba28bb164a16a877e05d42f3beb holds the same two files.
+
+License: BSD, LICENSE.
+
+The site's copies are assets/js/borrowed/coolclock.js and, beside it,
+coolclock-LICENSE.txt, both unchanged. assets/js/clock.js fetches the script on
+wide screens only. It replaces CoolClock's nextTick from outside, because the
+original gives setTimeout a line of text to run as code.

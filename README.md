@@ -2,7 +2,7 @@
 
 A free, accessible static website showcasing open-source 3D-printed assistive technology by Brennen Johnston, lead of WATAP's 3D Printed Assistive Technology Program. The site presents ready-to-print devices, works in progress seeking collaboration, and completed custom builds, plus a curated hub of assistive technology maker resources.
 
-Built with [Jekyll](https://jekyllrb.com/) and hosted for free on GitHub Pages. There are three small scripts, for optional sounds, a music player, a Motion switch and a few secrets, and a borrowed one that is fetched only when someone asks for snow; there is no build pipeline to maintain and no framework: adding a project is just adding one Markdown file.
+Built with [Jekyll](https://jekyllrb.com/) and hosted for free on GitHub Pages. There are four small scripts, for optional sounds, a music player, a Motion switch, a few secrets and a clock, and two borrowed ones: one draws the clock, and one is fetched only when someone asks for snow; there is no build pipeline to maintain and no framework: adding a project is just adding one Markdown file.
 
 ## Adding or editing projects
 
@@ -38,6 +38,7 @@ The look of this site is a collage of pieces other people made and shared under 
 | The rising bubble, from the drawing of KDE's [Bubblemon](https://invent.kde.org/plasma/kdeplasma-addons/-/tree/v4.3.4/applets/bubblemon) | Trever Fischer | GNU LGPL 2 or later |
 | Wanda the fish, from [GNOME's panel](https://download.gnome.org/sources/gnome-panel/2.28/) | Ulisse Perusin, with Lapo Calamandrei and Jakub Steiner | GNU GPL 2 |
 | The snow, [Snowstorm](https://github.com/scottschiller/Snowstorm) | Scott Schiller | BSD |
+| The clock's face, [CoolClock](https://github.com/simonbaird/CoolClock) | Simon Baird | BSD |
 | The footer's badge, from the [Any Browser campaign](https://anybrowser.org/campaign/abgraphics.html) | The campaign's makers | Free to use on sites that take part |
 
 The project photographs are my own; the two symposium photographs on the collaborations page are KEMi's. Every page's footer links to the Credits page (`credits.md`, published at /credits/), which names each author and lists every piece with its license.
@@ -167,6 +168,7 @@ The project photographs are my own; the two symposium photographs on the collabo
 | L123 | The second secret: a sheet of bubble wrap that one key, a resting mouse or a finger can pop | `secrets.html`, `assets/js/secrets.js`, `assets/css/borrowed/cyanobacteria.css` |
 | L124 | Show desktop: a thin strip of glass at the corner of every page hides the page, so that the wallpaper shows | `_includes/footer.html`, `secrets.html`, `assets/js/secrets.js`, `assets/css/borrowed/cyanobacteria.css`, `assets/css/print.css` |
 | L125 | The third secret: snow behind every page on wide screens while motion is on, until it is stopped, and clear glass while it falls. Also a button beside Wanda's picture that calls her back | `assets/js/borrowed/snowstorm.js`, `secrets.html`, `assets/js/secrets.js`, `assets/js/motion.js`, `assets/css/borrowed/cyanobacteria.css`, `assets/css/print.css` |
+| L126 | A clock under the music player on wide screens, with the time in words under it. Its second hand moves only while motion is on | `_includes/clock.html`, `_includes/head.html`, `_includes/header.html`, `assets/js/clock.js`, `assets/js/borrowed/coolclock.js`, `assets/css/borrowed/cyanobacteria.css`, `assets/css/print.css` |
 
 The missing numbers were never needed in the site: licensed pieces covered L2, L6 and L7, L3 and L5 were dropped, and L8 was a one-off script outside the site. L19 to L31 came in a second pass, after I tested the first version and wanted the light glass and the arrangement of the site I took inspiration from back without losing the accessibility work. L32 to L36 are 18 condition and loop lines the project templates have had since July 2026, before this ledger began; I approved them as they stand. L37 came with the Tactile Map guide page. L38 to L82 came with the sounds in November 2026. L97 to L100 came from a check with the NVDA screen reader in November 2026. L101 to L103 came with the music player's volume the same month. L104 to L107 came with the print layout in December 2026. L108 came with a fix for narrow screens the same month. L109 to L111 came with the phone layout, also that month. The sound script is cut down from one I wrote for the OpenSCAD Assistive Forge; the lines it shares with that project are my own and have no numbers, and the numbered lines are the ones written or reshaped for this site.
 
@@ -204,7 +206,8 @@ The missing numbers were never needed in the site: licensed pieces covered L2, L
     ├── js/sound.js        # Optional sounds, their switch and the music player
     ├── js/motion.js       # The Motion switch
     ├── js/secrets.js      # The Secrets page, the swimming fish, the bubble wrap, show desktop and the snow
-    ├── js/borrowed/       # Snowstorm, unchanged, with its license
+    ├── js/clock.js        # The clock under the music player
+    ├── js/borrowed/       # Snowstorm and CoolClock, unchanged, with their licenses
     ├── sounds/            # The sound files, with their notice, licenses and captions
     ├── docs/              # PDFs (tactile map guide)
     └── images/

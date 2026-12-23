@@ -117,6 +117,8 @@
    Added on 2026-12-23, approved by the owner: ledger line L125, after the fish's rules, the snow. Its flakes pass behind words too: with a still
      flake of the largest size every 16 px, on all six backgrounds at 1280 and 1920 px, the lowest are 5.39:1 for normal text and 3.32:1 for
      large text.
+   Added on 2026-12-23, approved by the owner: ledger line L126, before the Run box's rules, the clock. The music player's margin (L89) and title
+     size (L113) cover its box too. Against its face, the black hands are 18.8:1 and the red second hand 3.57:1.
 */
 
 /* start light mode styling */
@@ -393,7 +395,7 @@ pre { overflow-x: auto; }
 .music-list { list-style: none; margin: 0; padding: 0; }
 .music-list button { display: flex; justify-content: space-between; width: 100%; margin: 4px 0; }
 .music-list button[aria-current="true"] { font-weight: 700; box-shadow: inset 0 0 0 2px var(--pill); }
-.music-mini { margin: 8px 5px; }
+.music-mini, .clock { margin: 8px 5px; }
 .music-mini .music-now strong { font-size: 1.0625rem; }
 .music-mini .music-toolbar button { padding: 0; }
 .music-playlist summary { padding: 10px 0; }
@@ -455,6 +457,16 @@ body:not(.show-desktop) #desktop-button::after { display: none; }
 	.show-desktop > :not(.bubbles, .wanda, .snow) { visibility: hidden; }
 	.show-desktop #desktop-button { position: fixed; visibility: visible; }
 }
+/* the clock (L126), on wide screens only. Its room is held until its script shows it. A contrast theme keeps the light face behind the black hands */
+.clock { text-align: center; }
+#clock-face { width: 10rem; height: 10rem; border-radius: 50%; background: var(--w7-el-bg); box-shadow: var(--lift); forced-color-adjust: none; }
+#clock-words { font-size: 1.1875rem; font-weight: 700; }
+@media screen and (min-width: 75rem) and (scripting: enabled) {
+	.clock[hidden] { display: block; visibility: hidden; }
+}
+@media not all and (min-width: 75rem) {
+	.clock { display: none; }
+}
 /* the Run box and its answers (L121) */
 .run-box p:first-child { display: flex; flex-wrap: wrap; gap: 8px; }
 .run-box label { flex-basis: 100%; font-weight: 700; }
@@ -478,7 +490,7 @@ nav[aria-label="Breadcrumb"] a { background: none; }
 .window-body, .site-footer .wrapper, nav[aria-label="Breadcrumb"], textarea { text-shadow: none; }
 /* the music player's words, and the title and Menu link on a phone, kept readable on the light glass (L113) */
 .music-screen, .menu-link, .site-title { text-shadow: var(--glow-title), var(--glow-title); }
-.music-mini .title-bar-text, .music-mini .music-now strong, .menu-link { font-size: 1.1875rem; font-weight: 700; }
+.music-mini .title-bar-text, .clock .title-bar-text, .music-mini .music-now strong, .menu-link { font-size: 1.1875rem; font-weight: 700; }
 .post-list-heading { display: block; margin: 2px 2px 12px; padding: 6px 10px; border: var(--edge); border-radius: 12px; background: var(--gloss), var(--sky); box-shadow: var(--lift); font-weight: 700; }
 
 /* the compromise look (D10): the latest projects as tiles in a row (L29) and the box rows (L30) */
