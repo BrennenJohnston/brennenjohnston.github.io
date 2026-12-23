@@ -110,6 +110,8 @@
    Added on 2026-12-22, approved by the owner: ledger lines L121 and L122, after the bubbles, the fish's layer and the Secrets page's own rules.
      She swims behind the glass, so her path does cross behind words: with a fish behind every part of the window at once, on all six
      backgrounds at 1280 and 1920 px, the lowest are 5.40:1 for normal text and 3.46:1 for large text.
+   Added on 2026-12-23, approved by the owner: ledger line L123, the Secrets page's bubble wrap, after the round categories (L31), whose rule
+     gives the bubbles their look. Each bubble is 58 px with its border, and its edge is at least 4.85:1 against the panel.
 */
 
 /* start light mode styling */
@@ -508,7 +510,7 @@ aside.home > section.full ul.post-list a {
   gap: 6px;
   padding-block: 4px;
 }
-aside.home > section.full ul.post-list img {
+aside.home > section.full ul.post-list img, #bubble-wrap div button {
   box-sizing: content-box;
   width: 48px;
   height: 48px;
@@ -518,6 +520,14 @@ aside.home > section.full ul.post-list img {
   background: radial-gradient(circle at 35% 28%, rgba(255,255,255,0.95) 0 10%, rgba(255,255,255,0.35) 30%, rgba(63,147,232,0.55) 62%, rgba(20,90,180,0.8) 100%);
   box-shadow: inset 0 -6px 10px rgba(0,30,70,0.35), 0 3px 7px rgba(0,30,70,0.4);
 }
+/* the bubble wrap (L123); the bubbles' look is the round categories' (L31) */
+#bubble-wrap { border: 0; margin: 0; padding: 0; }
+#bubble-wrap legend { font-weight: 700; margin: 0 5px; padding: 0; }
+#bubble-wrap div { display: flex; flex-wrap: wrap; gap: 6px; max-width: 314px; margin: 8px 5px; }
+#bubble-wrap div button { width: 56px; height: 56px; min-width: 0; min-height: 0; padding: 0; }
+#bubble-wrap div button::before, #bubble-wrap div button::after { display: none; }
+#bubble-wrap div button:hover { filter: brightness(1.15); }
+#bubble-wrap div button:disabled { filter: none; background: none; border-style: dashed; box-shadow: inset 0 3px 6px rgba(0,30,70,0.45); }
 
 /* the Tactile Map guide's row headers read like the PDF's first column (L37) */
 th[scope="row"] {
