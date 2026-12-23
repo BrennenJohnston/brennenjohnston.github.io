@@ -23,7 +23,7 @@
      the range slider rules (26; nine came back on 2026-11-11, see the end of this note);
      the .loader and .spinner rules (2);
      the tab rules (12);
-     the text input and textarea rules (5);
+     the text input and textarea rules (5; one came back on 2026-12-22, see the end of this note);
      the .tree-view rules (11; six came back on 2026-12-22, see the end of this note);
      the link and text style rules (a, .instruction, .header) (8);
      the window footer rules (.window footer, .window-footer) (2);
@@ -77,6 +77,9 @@
      three .has-connector rules), and the two :root variables they use (--w7-tvb-size, --w7-tv-left), at the end of the file. Changed values: the
      dotted lines from #000 to #fff, and from var(--w7-tvb-size) to 22px where they meet a row, as the rows here are at least 44px tall. Left out:
      the link color rule, and the .has-container and .has-collapse-button rules.
+   Restored on 2026-12-22, approved by the owner: one of the text input rules deleted above, for the Secrets page's Run box, at the end of the
+     file. It names only input[type=text] of the original's six. Left out: its border's transition, and the height, :hover, :focus and :disabled
+     rules (the box takes its height and the links' focus ring from cyanobacteria.css).
 */
 :root{--w7-font:500 1.0625rem "M PLUS Rounded 1c", sans-serif;
 --w7-surface:rgba(3,97,174,0.9);
@@ -276,3 +279,13 @@ position:absolute;
 right:calc(100% + var(--w7-tvb-size)/4);
 top:22px;
 width:calc(var(--w7-tv-left)/2)}
+
+/* the text box, for the Secrets page */
+input[type=text]{background-color:#fff;
+border-color:#abadb3 #dbdfe6 #e3e9ef #e2e3ea;
+border-radius:2px;
+border-style:solid;
+border-width:1px;
+box-sizing:border-box;
+font:var(--w7-font);
+padding:3px 4px 5px}

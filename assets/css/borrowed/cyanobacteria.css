@@ -107,6 +107,9 @@
      words are in a bubble's path. The bubbles' layer is a direct child of the body, behind everything else, and shows only while motion is on.
    Changed on 2026-12-22, approved by the owner: ledger line L118, the menu's rule that lines its icons up with the words covers the site map too.
    Changed on 2026-12-22, approved by the owner: ledger line L119, the Pop out link's rule covers the footer's badge too.
+   Added on 2026-12-22, approved by the owner: ledger lines L121 and L122, after the bubbles, the fish's layer and the Secrets page's own rules.
+     She swims behind the glass, so her path does cross behind words: with a fish behind every part of the window at once, on all six
+     backgrounds at 1280 and 1920 px, the lowest are 5.40:1 for normal text and 3.46:1 for large text.
 */
 
 /* start light mode styling */
@@ -399,9 +402,9 @@ pre { overflow-x: auto; }
 }
 #motion-switch { margin-top: 6px; }
 @media not all and (min-width: 75rem) {
-	#motion-switch, .bubbles { display: none; }
+	#motion-switch, .bubbles, .wanda { display: none; }
 }
-.bubbles { --side: calc((100vw - 68rem) / 2); position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.bubbles, .wanda { --side: calc((100vw - 68rem) / 2); position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
 .bubbles span { --size: calc(var(--big) + var(--side) * 0.08); position: absolute; top: 100%; left: calc(var(--side) * var(--at) - var(--size) / 2); width: var(--size); height: var(--size); background: url(/assets/images/site/bubble.svg) center / contain no-repeat; animation: bubble-rise var(--time) linear var(--begun) infinite, bubble-sway 7s ease-in-out var(--begun) infinite alternate; }
 .bubbles span:nth-child(even) { left: calc(100% - var(--side) * var(--at) - var(--size) / 2); }
 .bubbles span:nth-child(1) { --at: 0.25; --big: 34px; --time: 38s; --begun: -5s; }
@@ -414,6 +417,24 @@ pre { overflow-x: auto; }
 .bubbles span:nth-child(8) { --at: 0.2; --big: 20px; --time: 31s; --begun: -27s; }
 @keyframes bubble-rise { to { translate: 0 calc(-100vh - 100%); } }
 @keyframes bubble-sway { from { transform: translateX(-6px); } to { transform: translateX(6px); } }
+/* Wanda the fish, once freed on the Secrets page (L122): she crosses behind the page, turns out of sight and comes back */
+.wanda > div { position: absolute; top: 42%; left: 100%; animation: wanda-cross 40s linear infinite alternate, wanda-turn 80s step-end infinite; }
+.wanda > div > div { width: 144px; height: 98px; overflow: hidden; animation: wanda-bob 4s ease-in-out infinite alternate; }
+.wanda span { display: block; width: 800%; height: 100%; background: url(/assets/images/site/wanda-swims.svg) 0 0 / 100% 100% no-repeat; animation: wanda-tail 2.4s steps(8) infinite; }
+@keyframes wanda-cross { to { translate: calc(-100vw - 100%) 0; } }
+@keyframes wanda-turn { 50% { scale: -1 1; } }
+@keyframes wanda-bob { from { transform: translateY(-14px); } to { transform: translateY(14px); } }
+@keyframes wanda-tail { to { transform: translateX(-100%); } }
+/* the Run box and its answers (L121) */
+.run-box p:first-child { display: flex; flex-wrap: wrap; gap: 8px; }
+.run-box label { flex-basis: 100%; font-weight: 700; }
+.run-box input { min-height: 44px; width: 16rem; max-width: 100%; }
+.run-box button, .secret-answer button { min-height: 44px; }
+.run-box input:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; box-shadow: 0 0 0 2px var(--w7-el-c); }
+.secret-answer summary { padding: 10px 0; }
+@media (scripting: enabled) {
+	.run-box[hidden] { display: block; visibility: hidden; }
+}
 .title-bar-text h1, .title-bar-text h2, .title-bar-text h3 { font-weight: 700; }
 .title-bar-text h3 { font-size: 1.1875rem; }
 .window-body { border-radius: 8px; }

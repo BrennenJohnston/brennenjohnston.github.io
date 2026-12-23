@@ -2,7 +2,7 @@
 
 A free, accessible static website showcasing open-source 3D-printed assistive technology by Brennen Johnston, lead of WATAP's 3D Printed Assistive Technology Program. The site presents ready-to-print devices, works in progress seeking collaboration, and completed custom builds, plus a curated hub of assistive technology maker resources.
 
-Built with [Jekyll](https://jekyllrb.com/) and hosted for free on GitHub Pages. There are two small scripts, for optional sounds, a music player and a Motion switch; there is no build pipeline to maintain and no framework: adding a project is just adding one Markdown file.
+Built with [Jekyll](https://jekyllrb.com/) and hosted for free on GitHub Pages. There are three small scripts, for optional sounds, a music player, a Motion switch and a few secrets; there is no build pipeline to maintain and no framework: adding a project is just adding one Markdown file.
 
 ## Adding or editing projects
 
@@ -161,6 +161,8 @@ The project photographs are my own; the two symposium photographs on the collabo
 | L118 | The site map: every page as a tree of folders that lists new projects and categories by itself, its link in the footer, and its icons in line with the words | `site-map.md`, `_includes/footer.html`, `assets/css/borrowed/cyanobacteria.css` |
 | L119 | The Any Browser badge and its link at the end of the footer | `_includes/footer.html`, `assets/css/borrowed/cyanobacteria.css`, `assets/css/print.css` |
 | L120 | Wanda the fish and a link to the site map on the page not found | `404.html` |
+| L121 | The Secrets page: a Run box that takes secret words, and a hint and an answer for each secret | `secrets.html`, `assets/js/secrets.js`, `_includes/head.html`, `_includes/footer.html`, `site-map.md`, `assets/css/borrowed/cyanobacteria.css`, `assets/css/borrowed/7css.css`, `assets/css/print.css` |
+| L122 | The first secret: Wanda the fish swims behind every page on wide screens while motion is on, until she is called back | `assets/js/secrets.js`, `assets/js/motion.js`, `assets/css/borrowed/cyanobacteria.css`, `assets/css/print.css` |
 
 The missing numbers were never needed in the site: licensed pieces covered L2, L6 and L7, L3 and L5 were dropped, and L8 was a one-off script outside the site. L19 to L31 came in a second pass, after I tested the first version and wanted the light glass and the arrangement of the site I took inspiration from back without losing the accessibility work. L32 to L36 are 18 condition and loop lines the project templates have had since July 2026, before this ledger began; I approved them as they stand. L37 came with the Tactile Map guide page. L38 to L82 came with the sounds in November 2026. L97 to L100 came from a check with the NVDA screen reader in November 2026. L101 to L103 came with the music player's volume the same month. L104 to L107 came with the print layout in December 2026. L108 came with a fix for narrow screens the same month. L109 to L111 came with the phone layout, also that month. The sound script is cut down from one I wrote for the OpenSCAD Assistive Forge; the lines it shares with that project are my own and have no numbers, and the numbered lines are the ones written or reshaped for this site.
 
@@ -197,6 +199,7 @@ The missing numbers were never needed in the site: licensed pieces covered L2, L
     ├── fonts/             # M PLUS Rounded 1c, self-hosted, with its license
     ├── js/sound.js        # Optional sounds, their switch and the music player
     ├── js/motion.js       # The Motion switch
+    ├── js/secrets.js      # The Secrets page and the swimming fish
     ├── sounds/            # The sound files, with their notice, licenses and captions
     ├── docs/              # PDFs (tactile map guide)
     └── images/

@@ -1,6 +1,7 @@
 /**
  * The Motion switch. It starts by the same rule as the Sounds switch, and
- * it shows or hides the layer of bubbles, which move only while they show.
+ * it shows or hides the layers of bubbles and of the freed fish, which move
+ * only while they show.
  * @license GPL-3.0-or-later
  */
 import { soundsStartOn } from './sound.js';
@@ -12,6 +13,11 @@ const MORE_CONTRAST = window.matchMedia('(prefers-contrast: more)');
 const FORCED_COLORS = window.matchMedia('(forced-colors: active)');
 
 let _motionOn = false;
+
+/** Whether things on the page may move just now. */
+export function motionIsOn() {
+  return _motionOn;
+}
 
 function _motionStartsOn(saved) {
   return soundsStartOn({
@@ -48,7 +54,7 @@ function _saveMotion(on) {
 
 function _useMotion(on) {
   _motionOn = on;
-  for (const layer of document.querySelectorAll('.bubbles')) {
+  for (const layer of document.querySelectorAll('.bubbles, .wanda')) {
     layer.hidden = !on;
   }
   const button = document.getElementById('motion-switch');
