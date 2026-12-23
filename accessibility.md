@@ -36,7 +36,7 @@ I try to respond to accessibility feedback within five business days.
 
 This site is designed to be compatible with current versions of Chrome, Edge, Firefox, and Safari on desktop and mobile, used with the screen readers, screen magnifiers, refreshable braille displays, speech input, and switch access built into or commonly used with those platforms.
 
-The site is plain HTML and CSS. Two small scripts add optional sounds, a music player and the Motion switch; every page works the same without them, and content stays readable at 400% zoom and with a user stylesheet applied.
+The site is plain HTML and CSS. Three small scripts add optional sounds, a music player, the Motion switch and a few secrets; every page except Secrets works the same without them, and content stays readable at 400% zoom and with a user stylesheet applied.
 
 ## Sound
 
@@ -48,7 +48,7 @@ Every page also has a small music player under the menu; nothing plays until you
 
 ## Motion
 
-On wide screens, a few small bubbles rise slowly beside the page on the home page and the Resource Hub. They never pass behind words, and screen readers skip them. The switch under the Sounds switch, "Motion: on" or "Motion: off", stops them, and your choice is kept on your device. Motion starts off when your device asks for reduced motion or more contrast, or uses a Windows contrast theme.
+On wide screens, a few small bubbles rise slowly beside the page on the home page and the Resource Hub. They never pass behind words, and screen readers skip them. If you free the fish on the [Secrets page]({{ '/secrets/' | relative_url }}), she swims slowly behind the glass on every page until you call her back. The switch under the Sounds switch, "Motion: on" or "Motion: off", stops them all, and your choice is kept on your device. Motion starts off when your device asks for reduced motion or more contrast, or uses a Windows contrast theme.
 
 ## Technical specifications
 

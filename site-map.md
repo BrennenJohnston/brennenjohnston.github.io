@@ -8,7 +8,7 @@ permalink: /site-map/
 {%- assign sheet = '/assets/images/icons/nuvola/mimetypes-html.png' | relative_url -%}
 {%- assign groups = "ready|ready-to-print|Ready to print,prototype|work-in-progress|Work in progress,custom|custom-builds|Custom one-off builds" | split: "," -%}
 {%- assign hub = "tactile-map-guide.md,guides/onshape-quick-start.md" | split: "," -%}
-{%- assign about_site = "accessibility.md,sounds.md,player.html,credits.md" | split: "," -%}
+{%- assign about_site = "accessibility.md,sounds.md,player.html,credits.md,secrets.html" | split: "," -%}
 <p>Every page on this site, set out as folders.</p>
 <ul class="tree-view has-connector" role="list">
   <li><a href="{{ '/' | relative_url }}"><img src="{{ sheet }}" alt="" width="24" height="24">Home</a></li>

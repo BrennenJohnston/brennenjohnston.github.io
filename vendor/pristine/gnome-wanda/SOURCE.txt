@@ -6,6 +6,10 @@ License: wanda.svg names GPL 2.0 in its own metadata, with Ulisse Perusin as
 its creator and Lapo Calamandrei and Jakub Steiner as contributors. COPYING is
 the license text that ships in the archive.
 
-The site's copy, assets/images/site/wanda.svg, is the first of the drawing's
-eight frames, with its gradients and blurs and nothing redrawn, without the
-blue strip behind it. The license text is beside it as wanda-LICENSE.txt.
+The site's copies are without the blue strip behind the fish, with the
+drawing's gradients and blurs and nothing redrawn: assets/images/site/wanda.svg
+is the first of its eight frames, and wanda-swims.svg is all eight. The license
+text is beside them as wanda-LICENSE.txt.
+
+The secret words "free the fish" are GNOME's too: its Run box checks for them in
+gnome-panel/panel-run-dialog.c, and gnome-panel/nothing.cP then draws this fish.
