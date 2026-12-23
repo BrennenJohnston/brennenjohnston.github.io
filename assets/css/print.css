@@ -30,7 +30,7 @@ body { background: none; margin: 0; padding: 0; }
 .container, .window, .window-body, .window > .title-bar, aside.home > section.full ul.post-list img { box-shadow: none; }
 
 /* what does nothing on paper (L105) */
-.a11y-kb-only, .bubbles, nav, .music-mini, #music-deck, audio, .footer-col-3 { display: none; }
+.a11y-kb-only, .bubbles, nav, .music-mini, #music-deck, audio, .footer-col-3, .any-browser { display: none; }
 p:has(+ audio) { display: none; }
 
 /* the boxes one under another, and what stays whole on a sheet (L106) */

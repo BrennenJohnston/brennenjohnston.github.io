@@ -36,6 +36,8 @@ The look of this site is a collage of pieces other people made and shared under 
 | The music player's three pieces, [Wallpaper, Pinball Spring and Disco Lounge](https://incompetech.com/music/royalty-free/) | Kevin MacLeod (incompetech.com) | CC BY 4.0 |
 | The music player's icons, from [Nuvola](http://web.archive.org/web/20090831103737/http://www.icon-king.com/projects/nuvola/) | David Vignoni | GNU LGPL 2.1 |
 | The rising bubble, from the drawing of KDE's [Bubblemon](https://invent.kde.org/plasma/kdeplasma-addons/-/tree/v4.3.4/applets/bubblemon) | Trever Fischer | GNU LGPL 2 or later |
+| Wanda the fish, from [GNOME's panel](https://download.gnome.org/sources/gnome-panel/2.28/) | Ulisse Perusin, with Lapo Calamandrei and Jakub Steiner | GNU GPL 2 |
+| The footer's badge, from the [Any Browser campaign](https://anybrowser.org/campaign/abgraphics.html) | The campaign's makers | Free to use on sites that take part |
 
 The project photographs are my own; the two symposium photographs on the collaborations page are KEMi's. Every page's footer links to the Credits page (`credits.md`, published at /credits/), which names each author and lists every piece with its license.
 
@@ -157,6 +159,8 @@ The project photographs are my own; the two symposium photographs on the collabo
 | L116 | Bubbles that rise beside the home page and the Resource Hub on wide screens while motion is on, never behind words and never on paper | `_layouts/default.html`, `index.md`, `resources.md`, `assets/css/borrowed/cyanobacteria.css`, `assets/css/print.css` |
 | L117 | The icon in the browser's tab, in two sizes | `_includes/head.html` |
 | L118 | The site map: every page as a tree of folders that lists new projects and categories by itself, its link in the footer, and its icons in line with the words | `site-map.md`, `_includes/footer.html`, `assets/css/borrowed/cyanobacteria.css` |
+| L119 | The Any Browser badge and its link at the end of the footer | `_includes/footer.html`, `assets/css/borrowed/cyanobacteria.css`, `assets/css/print.css` |
+| L120 | Wanda the fish and a link to the site map on the page not found | `404.html` |
 
 The missing numbers were never needed in the site: licensed pieces covered L2, L6 and L7, L3 and L5 were dropped, and L8 was a one-off script outside the site. L19 to L31 came in a second pass, after I tested the first version and wanted the light glass and the arrangement of the site I took inspiration from back without losing the accessibility work. L32 to L36 are 18 condition and loop lines the project templates have had since July 2026, before this ledger began; I approved them as they stand. L37 came with the Tactile Map guide page. L38 to L82 came with the sounds in November 2026. L97 to L100 came from a check with the NVDA screen reader in November 2026. L101 to L103 came with the music player's volume the same month. L104 to L107 came with the print layout in December 2026. L108 came with a fix for narrow screens the same month. L109 to L111 came with the phone layout, also that month. The sound script is cut down from one I wrote for the OpenSCAD Assistive Forge; the lines it shares with that project are my own and have no numbers, and the numbered lines are the ones written or reshaped for this site.
 
@@ -198,7 +202,7 @@ The missing numbers were never needed in the site: licensed pieces covered L2, L
     └── images/
         ├── icons/nuvola/  # Nuvola icons, with their license
         ├── collaborations/   # The two KEMi symposium photographs
-        ├── site/          # The wallpapers, the Bubble Rain one's edit settings, and the bubble with its license
+        ├── site/          # The wallpapers, the Bubble Rain one's edit settings, the badge, and the bubble and the fish with their licenses
         └── projects/<slug>/   # Photos, one folder per project
 ```
 

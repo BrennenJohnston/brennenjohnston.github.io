@@ -1,0 +1,14 @@
+ab_toyoda.gif, the badge "Viewable With Any Browser", from the Any Browser
+campaign. Fetched on 2026-12-22 inside
+https://anybrowser.org/campaign/bvgraphi.zip
+(SHA-256 944a4f3a559ac32ccdde9c53be715d2db8c95cf3d70632e3406134acdf8c4b81).
+
+Permission: abgraphics.html is the campaign's graphics page as it was that day,
+https://anybrowser.org/campaign/abgraphics.html. It says that the graphics'
+makers have given permission to use them to show that a site takes part in the
+campaign. It does not name the maker of each one.
+
+Age: the web archive's oldest copy of this file is from 2000-09-15.
+
+The site's copy is assets/images/site/viewable-with-any-browser.gif, unchanged
+but for its name.
