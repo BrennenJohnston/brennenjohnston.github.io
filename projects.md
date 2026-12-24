@@ -27,6 +27,7 @@ permalink: /projects/
 <ul role="list">
   {%- for c in site.data.categories -%}
   {%- assign in_cat = site.projects | where_exp: "p", "p.categories contains c.slug" -%}
+  {%- if in_cat.size == 0 -%}{%- continue -%}{%- endif -%}
   <li><a href="{{ c.url | relative_url }}">{{ c.name }} ({{ in_cat.size }})</a></li>
   {%- endfor -%}
 </ul>
