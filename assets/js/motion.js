@@ -1,7 +1,7 @@
 /**
- * The Motion switch. It starts by the same rule as the Sounds switch, and
- * it shows or hides the layers of bubbles and of the freed fish, which move
- * only while they show.
+ * The Motion switch. Unlike sounds, it starts on unless the device asks
+ * otherwise. It shows or hides the layers of bubbles and of the freed fish,
+ * which move only while they show.
  * @license GPL-3.0-or-later
  */
 import { soundsStartOn } from './sound.js';

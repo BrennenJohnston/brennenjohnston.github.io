@@ -5,7 +5,7 @@ permalink: /sounds/
 ---
 This site makes a few short sounds when you press or scroll, so that you can hear what you just did. Every sound is a recording of a real thing, made by a person and shared for others to use. None was made by a computer.
 
-The switch at the top of the menu on every page reads "Sounds: on" or "Sounds: off". Pressing it turns every sound off or on, and your choice is kept on this device. Nothing on this site needs sound: each sound has a twin you can see, listed with it below.
+The switch at the top of the menu on every page reads "Sounds: on" or "Sounds: off". Sounds start off. Pressing the switch turns every sound off or on, and your choice is kept on this device. Nothing on this site needs sound: each sound has a twin you can see, listed with it below.
 
 ## What you hear
 
@@ -127,10 +127,6 @@ The pieces are "Wallpaper", "Pinball Spring", "Disco Lounge", "Local Forecast - 
 - A key held down: one press, one sound.
 - Turning sounds off. The switch's new label is the confirmation.
 - Anything before your first press or key on a page. Browsers do not let a page make sound until then. Chrome and Edge count a press on the page before; Firefox asks for one on each page.
-
-## When sounds start off
-
-Sounds start off, until you turn them on, when your device asks for reduced motion or more contrast, or uses a Windows contrast theme. Once you press the switch, your choice is what counts.
 
 ## What I know is not perfect
 

@@ -373,9 +373,6 @@ const BIG_BUTTONS = [
 ].join(', ');
 const PRESS_TARGET = 'button, a[href]';
 const STORAGE_KEY_SOUNDS = 'sounds';
-// Whether Windows High Contrast starts with sounds off, as reduced motion
-// and more contrast do.
-const FORCED_COLORS_COUNT = true;
 const SOUNDS_TEXT = { on: 'Sounds: on', off: 'Sounds: off' };
 
 let _soundsOn = true;
@@ -388,9 +385,10 @@ let _pressHeard = null;
 let _pressSound = null;
 
 /**
- * Whether sounds start on. A saved choice wins. With none saved they start
- * off for reduced motion, for more contrast, and for forced colors when
- * that counts; otherwise on.
+ * Whether the Motion switch starts on. A saved choice wins. With none saved
+ * it starts off for reduced motion, for more contrast, and for forced colors
+ * when that counts; otherwise on. Sounds do not use this: they start off
+ * until a visitor turns them on.
  * @param {{saved: string|null, reducedMotion: boolean,
  *   moreContrast: boolean, forcedColors: boolean,
  *   forcedColorsCounts: boolean}} given
@@ -407,10 +405,6 @@ export function soundsStartOn({
   if (saved === 'off') return false;
   if (reducedMotion || moreContrast) return false;
   return !(forcedColors && forcedColorsCounts);
-}
-
-function _prefers(query) {
-  return Boolean(window.matchMedia?.(query).matches);
 }
 
 function _savedSounds() {
@@ -1316,15 +1310,7 @@ function _restSwitch() {
 }
 
 function _startSounds() {
-  _useSounds(
-    soundsStartOn({
-      saved: _savedSounds(),
-      reducedMotion: _prefers('(prefers-reduced-motion: reduce)'),
-      moreContrast: _prefers('(prefers-contrast: more)'),
-      forcedColors: _prefers('(forced-colors: active)'),
-      forcedColorsCounts: FORCED_COLORS_COUNT,
-    })
-  );
+  _useSounds(_savedSounds() === 'on');
   _installPressSounds();
   _installLinkWait();
   _installScrollTicks();

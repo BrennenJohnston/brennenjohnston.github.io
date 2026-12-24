@@ -86,7 +86,7 @@ The project photographs are my own; the two symposium photographs on the collabo
 | L41 | Plays a press sound's takes in turn, so a repeated press does not repeat one recording | `assets/js/sound.js` |
 | L42 | Says which links count as big buttons: the menu, the site's title, a project's title, a category bubble | `assets/js/sound.js` |
 | L43 | Names the switch's two texts and the one thing the browser remembers | `assets/js/sound.js` |
-| L44 | Decides whether sounds start on: a saved choice first, then off for reduced motion, more contrast or a contrast theme | `assets/js/sound.js` |
+| L44 | Decides whether the Motion switch (L115) starts on: a saved choice first, then off for reduced motion, more contrast or a contrast theme | `assets/js/sound.js` |
 | L45 | Reads the device's preferences and the saved choice | `assets/js/sound.js` |
 | L46 | Asks for the press sounds ahead of the first press, and writes the switch's text | `assets/js/sound.js` |
 | L47 | Puts a choice to work, and saves it when the switch is pressed | `assets/js/sound.js` |
@@ -157,7 +157,7 @@ The project photographs are my own; the two symposium photographs on the collabo
 | L112 | Puts the newest project's tile across the width, with its photo beside its words where there is room | `assets/css/borrowed/cyanobacteria.css` |
 | L113 | A dark glow and a larger, bolder size that keep the music player's titles, the "Menu" link and the site's title readable on the light glass | `assets/css/borrowed/cyanobacteria.css` |
 | L114 | Gives each section its own background | `_config.yml`, `_layouts/default.html`, `assets/css/borrowed/cyanobacteria.css` |
-| L115 | The Motion switch, hidden until its script runs and left out on narrow screens, where nothing moves. It starts by the same rule as the sounds and keeps a choice only when it differs from what the device asks for | `assets/js/motion.js`, `_includes/head.html`, `_includes/header.html`, `assets/css/borrowed/cyanobacteria.css` |
+| L115 | The Motion switch, hidden until its script runs and left out on narrow screens, where nothing moves. It starts by the rule in L44 and keeps a choice only when it differs from what the device asks for | `assets/js/motion.js`, `_includes/head.html`, `_includes/header.html`, `assets/css/borrowed/cyanobacteria.css` |
 | L116 | Bubbles that rise beside the home page and the Resource Hub on wide screens while motion is on, never behind words and never on paper | `_layouts/default.html`, `index.md`, `resources.md`, `assets/css/borrowed/cyanobacteria.css`, `assets/css/print.css` |
 | L117 | The icon in the browser's tab, in two sizes | `_includes/head.html` |
 | L118 | The site map: every page as a tree of folders that lists new projects and categories by itself, its link in the footer, and its icons in line with the words | `site-map.md`, `_includes/footer.html`, `assets/css/borrowed/cyanobacteria.css` |
@@ -172,6 +172,7 @@ The project photographs are my own; the two symposium photographs on the collabo
 | L127 | Three more pieces in the music player, with their credits and captions. The longest title stays on one line, so the buttons do not move, and the small window opens larger, to show the longer playlist and its three buttons in one row | `_includes/music-player.html`, `player.html`, `assets/music/captions/`, `assets/js/sound.js`, `assets/css/borrowed/cyanobacteria.css` |
 | L128 | Puts the music player and the clock after the content, in a box of their own. On wide screens a grid keeps them under the menu. Also names the clock for screen readers | `_layouts/default.html`, `_includes/header.html`, `_includes/clock.html`, `assets/css/borrowed/cyanobacteria.css` |
 | L129 | Below 61rem (976 px), puts the menu's buttons in rows above the content | `assets/css/borrowed/cyanobacteria.css` |
+| L130 | Sounds start off, and on only for a visitor who turned them on | `assets/js/sound.js` |
 
 The missing numbers were never needed in the site: licensed pieces covered L2, L6 and L7, L3 and L5 were dropped, and L8 was a one-off script outside the site. L19 to L31 came in a second pass, after I tested the first version and wanted the light glass and the arrangement of the site I took inspiration from back without losing the accessibility work. L32 to L36 are 18 condition and loop lines the project templates have had since July 2026, before this ledger began; I approved them as they stand. L37 came with the Tactile Map guide page. L38 to L82 came with the sounds in November 2026. L97 to L100 came from a check with the NVDA screen reader in November 2026. L101 to L103 came with the music player's volume the same month. L104 to L107 came with the print layout in December 2026. L108 came with a fix for narrow screens the same month. L109 to L111 came with the phone layout, also that month. The sound script is cut down from one I wrote for the OpenSCAD Assistive Forge; the lines it shares with that project are my own and have no numbers, and the numbered lines are the ones written or reshaped for this site.
 
