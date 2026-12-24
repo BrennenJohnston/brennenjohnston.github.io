@@ -34,6 +34,10 @@ status: ready
 # (You can list more than one, separated by commas.)
 categories: [eating-drinking]
 
+# The license, in one or two plain sentences. Copy it from the model page or the repository.
+# Leave this line out if you are not sure:
+license: CC BY 4.0. You may use, change and share the files, also commercially, if you give credit.
+
 # One plain-language sentence shown on the project card (about 140 characters max):
 summary: A wide, soft-grip handle that snaps onto standard spoons for easier holding.
 

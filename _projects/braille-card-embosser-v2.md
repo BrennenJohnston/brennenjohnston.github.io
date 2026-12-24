@@ -3,6 +3,7 @@ title: Custom Braille Card Embosser V2 (Tactile Friendly)
 date: 2026-10-07
 status: ready
 categories: [communication]
+license: The cylinder generator's source files on GitHub are under the PolyForm Noncommercial License 1.0.0. You may use, change and share them, but not for commercial purposes.
 summary: "The hand-operated braille card embosser rebuilt from testers' feedback so a blind user can assemble, load and work it by touch: keyed gears that fit one place only, tactile arrows, and no fasteners."
 cover_image: /assets/images/projects/braille-card-embosser-v2/finished-standing.jpg
 cover_alt: "The finished embosser standing on a dark cutting mat: a white oval Base and tower, a cyan Lid on top, and a yellow Handle rising from the Lid with its flat grip pointing away. The two cylinders and their pink gears show through the window in the front of the tower."

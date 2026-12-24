@@ -3,6 +3,7 @@ title: "Click Me: Solderless Hot-Swap Access Switch"
 date: 2026-09-22
 status: prototype
 categories: [computer-access, gaming-recreation]
+license: The hardware is under CERN-OHL-W v2 or later, the software under GPL-3.0-or-later, and the instructions and photographs under CC BY-SA 4.0.
 summary: A 3D-printed accessibility switch with a 3.5 mm plug, built without soldering, where the button is an ordinary mechanical keyboard switch you can swap in seconds to change how hard it is to press.
 cover_image: /assets/images/projects/click-me-switch/click-me-switch-01.jpg
 cover_alt: "A black-gloved finger presses the large lime-green button of the Click Me switch, and a black cable runs from the switch to a toy fire truck with a red cab and a clear body full of red, blue, and teal gears. The truck's lights are on and teal beams shine from its side across a pale wood table."

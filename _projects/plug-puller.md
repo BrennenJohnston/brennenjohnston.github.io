@@ -3,6 +3,7 @@ title: Parametric Plug Puller (Customizable)
 date: 2026-10-27
 status: ready
 categories: [daily-living]
+license: The source files on GitHub are under the PolyForm Noncommercial License 1.0.0. You may use, change and share them, but not for commercial purposes.
 summary: "A customizable tool that grips an electrical plug so you can pull it from the outlet with your whole hand instead of a fingertip pinch."
 cover_image: /assets/images/projects/plug-puller/stage-pull-standard-plug.jpg
 cover_alt: "A gloved hand with two fingers through the finger holes of a green two-sided puller, pulling a black 3-prong plug straight out of a yellow power strip on a grey cutting mat."
