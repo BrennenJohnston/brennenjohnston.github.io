@@ -3,8 +3,8 @@ title: Door Button Reaching Tool
 date: 2023-09-01
 status: custom
 categories: [daily-living]
-summary: A safety-focused reaching tool for pressing a workplace door-open button that furniture had put out of reach.
-cover_image: /assets/images/projects/door-button-reacher/door-reacher-full.jpg
+description: A safety-focused reaching tool for pressing a workplace door-open button that furniture had put out of reach.
+image: /assets/images/projects/door-button-reacher/door-reacher-full.jpg
 cover_alt: "A hand holds a long reaching tool with a black grip-tape handle, a white pole, and a rubber cane tip on the end."
 gallery:
   - image: /assets/images/projects/door-button-reacher/door-reacher-grip.jpg

@@ -4,8 +4,8 @@ date: 2026-06-20
 status: ready
 categories: [communication]
 license: The source files on GitHub are under the PolyForm Noncommercial License 1.0.0. You may use, change and share them, but not for commercial purposes.
-summary: "Type any text and generate a 3D-printable braille sign, card, or bracelet charm, with a Liblouis braille translation."
-cover_image: /assets/images/projects/braille-sign-maker/braille-sign-customizer.jpg
+description: "Type any text and generate a 3D-printable braille sign, card, or bracelet charm, with a Liblouis braille translation."
+image: /assets/images/projects/braille-sign-maker/braille-sign-customizer.jpg
 cover_alt: "The Braille Card Designer in the OpenSCAD Assistive Forge web app with the Braille Sign tool open. On the left, the text CREATE Tinker Tuesday, English (UEB) Grade 2 contracted braille and a braille preview of the line; on the right, a yellow 3D preview seen from above of a sign plate reading CREATE TINKER TUESDAY in raised capitals, with a narrow braille plate in front of it."
 redirect_from:
   - /projects/braille-card-maker/

@@ -3,8 +3,8 @@ title: Custom Braille Card Embosser (Hand Operated)
 date: 2026-07-15
 status: ready
 categories: [communication]
-summary: A fully 3D-printable, hand-operated embosser for making custom braille cards, with no electronics, fasteners, or glue.
-cover_image: /assets/images/projects/braille-card-embosser/cover.png
+description: A fully 3D-printable, hand-operated embosser for making custom braille cards, with no electronics, fasteners, or glue.
+image: /assets/images/projects/braille-card-embosser/cover.png
 cover_alt: "White and blue 3D-printed braille embosser standing beside a white card embossed with braille, on a bright green promotional background with braille-dot decorations and the text Custom Braille Embosser."
 links:
   - label: "Download the Custom Braille Card Embosser (Hand Operated) on Printables"

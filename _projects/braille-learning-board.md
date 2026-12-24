@@ -3,8 +3,8 @@ title: Better Braille Alphabet Board
 date: 2024-03-01
 status: ready
 categories: [communication]
-summary: A printable braille alphabet board pairing raised print letters with accurately domed braille, assembled without adhesives.
-cover_image: /assets/images/projects/braille-learning-board/braille-board.jpg
+description: A printable braille alphabet board pairing raised print letters with accurately domed braille, assembled without adhesives.
+image: /assets/images/projects/braille-learning-board/braille-board.jpg
 cover_alt: "White board with raised black print letters, each with braille dots beneath; an inset magnified circle shows the letter D and the dome shape of the braille dots."
 links:
   - label: "Download the Better Braille Alphabet Board on MakerWorld"

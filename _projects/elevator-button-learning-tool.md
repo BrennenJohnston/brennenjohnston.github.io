@@ -3,8 +3,8 @@ title: Elevator Button Learning Tiles and Tray
 date: 2023-03-01
 status: ready
 categories: [daily-living]
-summary: Flashcard-style tactile tiles carrying elevator button numbers and symbols at accessibility-standard size, plus a tray to hold them, for learning to identify buttons by touch.
-cover_image: /assets/images/projects/elevator-button-learning-tool/elevator-buttons-print.jpg
+description: Flashcard-style tactile tiles carrying elevator button numbers and symbols at accessibility-standard size, plus a tray to hold them, for learning to identify buttons by touch.
+image: /assets/images/projects/elevator-button-learning-tool/elevator-buttons-print.jpg
 cover_alt: "Purple 3D-printed square tiles on a printer bed, each with a raised elevator button number or symbol such as 1 through 10, a star, and door controls."
 links:
   - label: "Download the Elevator Button Learning Tiles and Tray on Thingiverse (button numbers and symbols)"

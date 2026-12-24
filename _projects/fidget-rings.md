@@ -3,8 +3,8 @@ title: WATAP Fidget Rings
 date: 2025-06-01
 status: ready
 categories: [gaming-recreation]
-summary: A tactile fidget ring whose outer surface spells "WATAP" in raised letters and a braille translation.
-cover_image: /assets/images/projects/fidget-rings/fidget-rings.jpg
+description: A tactile fidget ring whose outer surface spells "WATAP" in raised letters and a braille translation.
+image: /assets/images/projects/fidget-rings/fidget-rings.jpg
 cover_alt: "One purple 3D-printed fidget ring on a dark cutting mat, its outer surface spelling WATAP in raised letters, with ridged inner rings."
 links:
   - label: "Download the WATAP Fidget Rings on MakerWorld"

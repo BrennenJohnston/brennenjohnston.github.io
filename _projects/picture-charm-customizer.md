@@ -4,8 +4,8 @@ date: 2026-06-18
 status: ready
 categories: [communication]
 license: The charm generator file is CC0 (public domain), so you may use it for anything. The two fixed models on Thingiverse have their own licenses, shown there.
-summary: Make 3D-printable bracelet charms from a built-in symbol library or your own picture, for communication aids, task-list prompts, and picture bracelets.
-cover_image: /assets/images/projects/picture-charm-customizer/symbol-charm-bracelet.jpg
+description: Make 3D-printable bracelet charms from a built-in symbol library or your own picture, for communication aids, task-list prompts, and picture bracelets.
+image: /assets/images/projects/picture-charm-customizer/symbol-charm-bracelet.jpg
 cover_alt: "Green bracelet with black square charms showing a sad face, a thumbs up, a question mark, and an angry face."
 links:
   - label: Customize in the web app (OpenSCAD Assistive Forge)

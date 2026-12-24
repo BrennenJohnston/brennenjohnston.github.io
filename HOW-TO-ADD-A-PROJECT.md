@@ -38,12 +38,13 @@ categories: [eating-drinking]
 # Leave this line out if you are not sure:
 license: CC BY 4.0. You may use, change and share the files, also commercially, if you give credit.
 
-# One plain-language sentence shown on the project card (about 140 characters max):
-summary: A wide, soft-grip handle that snaps onto standard spoons for easier holding.
+# One plain-language sentence (about 140 characters max). It shows on the project card,
+# in search results, and when someone shares the page:
+description: A wide, soft-grip handle that snaps onto standard spoons for easier holding.
 
-# The cover photo. Upload the photo first (see "How to add photos" below),
-# then put its path here:
-cover_image: /assets/images/projects/adaptive-spoon-grip/cover.jpg
+# The cover photo, which also shows when someone shares the page. Upload the photo
+# first (see "How to add photos" below), then put its path here:
+image: /assets/images/projects/adaptive-spoon-grip/cover.jpg
 
 # Describe what is VISIBLE in the photo, for people using screen readers.
 # Still required even though project cards no longer read it: this is what the
