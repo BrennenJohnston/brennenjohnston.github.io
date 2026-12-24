@@ -10,6 +10,9 @@ const SECOND_MS = 1000;
 const MINUTE_MS = 60000;
 // Twice the size it shows at, so that it stays sharp when the page is zoomed.
 const DRAWN_RADIUS = 160;
+// Firefox redraws so much for each tick that scrolling stutters, so there the
+// clock changes once a minute.
+const IS_FIREFOX = CSS.supports('-moz-appearance', 'none');
 const HOURS =
   'twelve one two three four five six seven eight nine ten eleven'.split(' ');
 const FIVES = ['', 'Five', 'Ten', 'Quarter', 'Twenty', 'Twenty-five', 'Half'];
@@ -42,6 +45,10 @@ function _tellTime(hour, minute) {
   );
 }
 
+function _hasSecondHand() {
+  return motionIsOn() && !IS_FIREFOX;
+}
+
 async function _makeClock() {
   await import('./borrowed/coolclock.js');
   // Its own nextTick gives setTimeout a line of text to run as code.
@@ -53,7 +60,7 @@ async function _makeClock() {
   const clock = new window.CoolClock({
     canvasId: 'clock-face',
     displayRadius: DRAWN_RADIUS,
-    showSecondHand: motionIsOn(),
+    showSecondHand: _hasSecondHand(),
   });
   clock.canvas.removeAttribute('style');
   document.querySelector('.clock').hidden = false;
@@ -65,7 +72,7 @@ async function _useClock() {
   _clockReady ??= _makeClock();
   const clock = await _clockReady;
   clock.stop();
-  clock.showSecondHand = motionIsOn();
+  clock.showSecondHand = _hasSecondHand();
   clock.tickDelay = clock.showSecondHand ? SECOND_MS : MINUTE_MS;
   if (WIDE.matches) clock.start();
 }

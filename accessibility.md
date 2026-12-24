@@ -48,7 +48,7 @@ Every page also has a small music player under the menu; nothing plays until you
 
 ## Motion
 
-On wide screens, the clock under the music player has a second hand, and a few small bubbles rise slowly beside the page on the home page and the Resource Hub. The bubbles never pass behind words, and screen readers skip them. On the [Secrets page]({{ '/secrets/' | relative_url }}) you can set a fish swimming and snow falling, slowly and behind the glass on every page, until you stop them. The switch under the Sounds switch, "Motion: on" or "Motion: off", stops them all, and your choice is kept on your device. Motion starts off when your device asks for reduced motion or more contrast, or uses a Windows contrast theme.
+On wide screens, the clock under the music player has a second hand, and a few small bubbles rise slowly beside the page on the home page and the Resource Hub. The bubbles never pass behind words, and screen readers skip them. Firefox shows no bubbles and no second hand, because they make its scrolling stutter. On the [Secrets page]({{ '/secrets/' | relative_url }}) you can set a fish swimming and snow falling, slowly and behind the glass on every page, until you stop them. The switch under the Sounds switch, "Motion: on" or "Motion: off", stops them all, and your choice is kept on your device. Motion starts off when your device asks for reduced motion or more contrast, or uses a Windows contrast theme.
 
 ## Technical specifications
 

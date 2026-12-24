@@ -121,6 +121,8 @@
      size (L113) cover its box too. Against its face, the black hands are 18.8:1 and the red second hand 3.57:1.
    Added on 2026-12-23, approved by the owner: ledger line L127, two declarations in the music player's rules (L89): the title's letters slightly
      closer, so that the longest title stays on one line, and the playlist's names at the start of their buttons.
+   Added on 2026-12-23, approved by the owner: ledger line L128, after the snow's rule, two rules for Firefox alone: no bubbles and clear glass. The
+     words were already measured on clear glass, with the snow (L125): 5.39:1 for normal text and 3.32:1 for large text at the lowest.
 */
 
 /* start light mode styling */
@@ -439,6 +441,11 @@ pre { overflow-x: auto; }
 /* the snow (L125): Snowstorm makes and places the flakes. With blurred glass in front of them, Firefox slows to about 5 frames a second, so the glass is clear while it snows */
 .snow div { scale: 2; text-shadow: none; }
 body:has(> .snow:not([hidden])) .window.glass::after { -webkit-backdrop-filter: none; backdrop-filter: none; }
+/* Firefox (L128): with bubbles behind the page it scrolls at about 4 frames a second, and blurred glass slows it too, so it gets no bubbles and clear glass */
+@supports (-moz-appearance: none) {
+	.bubbles { display: none; }
+	.window.glass::after { backdrop-filter: none; }
+}
 /* Show desktop (L124): a thin strip of glass at the corner, in a 44px button. Its name shows while the page is hidden, and is the way back. 16px from the edge, as some scroll bars float over the page there */
 .desktop-corner { display: flex; justify-content: flex-end; }
 #desktop-button { right: 16px; bottom: 0; min-width: 44px; min-height: 44px; outline-offset: -3px; }
