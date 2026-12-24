@@ -22,8 +22,8 @@ links:
     url: https://www.thingiverse.com/thing:7155293
 gallery:
   - image: /assets/images/projects/picture-charm-customizer/svg-editor.jpg
-    alt: "The Charm Designer's drawing editor open beside its settings. On the left, a row of built-in symbols (smiley face, heart, star, lightning bolt, crown, sun) with the smiley face chosen; in the middle, the smiley face shown large under Will print as; on the right, a Shapes panel saying one shape is thinner than 0.5 mm and may not print, with controls to delete small shapes."
-    caption: The drawing editor checking the built-in smiley face before it goes on a charm.
+    alt: "The Charm Designer's drawing editor, with a row of built-in symbols on the left, the chosen smiley face shown large in the middle, and a Shapes panel on the right."
+    caption: "The drawing editor checking the built-in smiley face before it goes on a charm. It warns that one shape is thinner than 0.5 mm and may not print, and offers to delete small shapes."
   - image: /assets/images/projects/picture-charm-customizer/task-charm-bracelet.jpg
     alt: "Red bracelet with numbered yellow and red square charms worn as a task list; the first charm shows a hearing aid and the second a microphone."
     caption: A task-list charm bracelet made by an assistive technology paraeducator for a student who is hard of hearing.

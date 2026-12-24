@@ -6,7 +6,7 @@ categories: [other]
 license: CC BY 4.0. You may use, change and share the files, also commercially, if you give credit.
 description: A 3D print of the Lorenz attractor, the butterfly-shaped mathematical curve, explored as a tactile STEM and sensory piece.
 image: /assets/images/projects/lorenz-attractor/lorenz-attractor-01.jpg
-cover_alt: "Two bright green 3D prints of the Lorenz attractor template, one about twice the size of the other. Each is a pair of joined round wings in a figure-eight outline, covered in raised rings and small arrowheads, with a hole through one wing and a thin tube with collars curving around the outside to a loose end."
+cover_alt: "Two bright green 3D prints of the Lorenz attractor template, one about twice the size of the other. Each is a pair of joined round wings covered in raised rings and small arrowheads, with a thin tube curving around them."
 links:
   - label: "Source files on GitHub (lorenz-attractor-openscad, with both models)"
     url: https://github.com/BrennenJohnston/lorenz-attractor-openscad

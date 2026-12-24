@@ -22,8 +22,8 @@ gallery:
     alt: "The Braille Charm tool with the name Brennen typed in and English (UEB) Grade 1 uncontracted chosen, a braille preview listing each charm's cells, and seven yellow charms standing on their sides in the 3D preview, each with braille dots on its face."
     caption: The Braille Charm tool running in the browser; the same OpenSCAD file also works in desktop OpenSCAD.
   - image: /assets/images/projects/picture-charm-customizer/svg-editor.jpg
-    alt: "The Charm Designer's drawing editor open beside its settings. On the left, a row of built-in symbols (smiley face, heart, star, lightning bolt, crown, sun) with the smiley face chosen; in the middle, the smiley face shown large under Will print as; on the right, a Shapes panel saying one shape is thinner than 0.5 mm and may not print, with controls to delete small shapes."
-    caption: The drawing editor checking the built-in smiley face before it goes on a charm.
+    alt: "The Charm Designer's drawing editor, with a row of built-in symbols on the left, the chosen smiley face shown large in the middle, and a Shapes panel on the right."
+    caption: "The drawing editor checking the built-in smiley face before it goes on a charm. It warns that one shape is thinner than 0.5 mm and may not print, and offers to delete small shapes."
 help_wanted: "Try the Braille Card Designer (signs, cards, and charms) and the Charm Designer's drawing editing, and share what works and what doesn't, especially braille readability on your printer."
 ---
 OpenSCAD Assistive Forge is a free web app that runs OpenSCAD customizers directly in your browser, with no install and no account, built to work with a keyboard, a screen reader, high contrast and a small screen. Open one of its built-in tools or your own OpenSCAD file, set the parameters, preview the model in 3D, and download the STL (stereolithography) model file for a 3D printer, or a flat file for a laser cutter. Everything runs on your device: nothing you type or upload leaves your browser, and braille translation uses [Liblouis](https://liblouis.io/), the open-source braille translator.

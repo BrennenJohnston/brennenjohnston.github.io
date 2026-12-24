@@ -18,8 +18,8 @@ links:
     url: https://github.com/BrennenJohnston/braille-cylinder-stl-generator-openscad
 gallery:
   - image: /assets/images/projects/braille-card-embosser-v2/overview-all-parts.jpg
-    alt: "All eleven parts laid out on a dark cutting mat: the white Base top left, the white Push-out Plate with its three pegs top centre, the two white cylinders covered in braille dots with a column of triangles down each side, the yellow L-shaped Handle at the right, the cyan Lid bottom left, the four pink gears bottom centre, and the yellow Knob bottom right."
-    caption: Every part before assembly. The two cylinders carry the message; everything else is printed once.
+    alt: "All eleven parts on a dark cutting mat: the white Base, Push-out Plate and two cylinders, the yellow Handle and Knob, the cyan Lid, and four pink gears."
+    caption: "Every part before assembly. The two cylinders, covered in braille dots, carry the message; everything else is printed once. The Push-out Plate is the part with three pegs."
   - image: /assets/images/projects/braille-card-embosser-v2/finished-with-embossed-card.jpg
     alt: "The finished embosser standing on a dark cutting mat with a white business card leaning against the front of its Base, rows of raised braille dots across the card."
     caption: The finished embosser with a card it embossed.

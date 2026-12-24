@@ -30,7 +30,7 @@ My focus in it is accessible documentation standards for DIY and 3D-printed assi
 KEMi held its [inaugural symposium](https://kemi.uw.edu/kemi-inaugural-symposium) on October 22, 2026, at the Husky Union Building, with more than 240 attendees from universities, hospitals, research institutes and industry across the Pacific Northwest. Our project was among the posters presented that afternoon, and I was there for the day; I appear in two of the event photographs on that page.
 
 <figure>
-  <img src="{{ '/assets/images/collaborations/kemi-symposium-poster.jpg' | relative_url }}" alt="Brennen, at the left in glasses and a patterned blue shirt, stands with two colleagues beside the project poster on its easel in a wood-panelled hall; all three wear lanyards. The poster's title reads Integrating Engineering and Rehabilitation Medicine to Improve Healthcare and Assistive Technology Access and Customizability." width="750" height="500" loading="lazy">
+  <img src="{{ '/assets/images/collaborations/kemi-symposium-poster.jpg' | relative_url }}" alt="Brennen, at the left in glasses and a patterned blue shirt, stands with two colleagues beside the project poster on its easel in a wood-panelled hall. All three wear lanyards." width="750" height="500" loading="lazy">
   <figcaption>At the poster session. Photograph: KEMi.</figcaption>
 </figure>
 
