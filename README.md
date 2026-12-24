@@ -1,6 +1,6 @@
 # DIY Assistive Technology created by Brennen
 
-A free, accessible static website showcasing open-source 3D-printed assistive technology by Brennen Johnston, lead of WATAP's 3D Printed Assistive Technology Program. The site presents ready-to-print devices, works in progress seeking collaboration, and completed custom builds, plus a curated hub of assistive technology maker resources.
+A free, accessible static website showcasing free designs for 3D-printed assistive technology by Brennen Johnston, lead of WATAP's 3D Printed Assistive Technology Program. The site presents ready-to-print devices, works in progress seeking collaboration, and completed custom builds, plus a curated hub of assistive technology maker resources.
 
 Built with [Jekyll](https://jekyllrb.com/) and hosted for free on GitHub Pages. There are four small scripts, for optional sounds, a music player, a Motion switch, a few secrets and a clock, and two borrowed ones: one draws the clock, and one is fetched only when someone asks for snow; there is no build pipeline to maintain and no framework: adding a project is just adding one Markdown file.
 
