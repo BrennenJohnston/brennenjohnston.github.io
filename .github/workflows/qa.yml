@@ -1,11 +1,14 @@
 name: QA
 
-# Pull requests only, so the native GitHub Pages deploy is untouched. The
+# On pull requests, and on every change to main, for a change made without one.
+# The native GitHub Pages deploy does not wait for this check. The
 # external-link job runs on a schedule instead of on every pull request:
 # Thingiverse, MakerWorld, and Printables bot-block datacenter IP addresses, and
 # a red X on every pull request from a rate limiter teaches everyone to ignore CI.
 on:
   pull_request:
+  push:
+    branches: [main]
   schedule:
     - cron: "0 13 * * 1"
   workflow_dispatch:
@@ -86,7 +89,7 @@ jobs:
 
   external-links:
     name: External links (weekly)
-    if: github.event_name != 'pull_request'
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

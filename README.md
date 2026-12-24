@@ -234,7 +234,7 @@ The published statement, including known exceptions, is at [/accessibility/](acc
 
 ## Quality checks
 
-`.github/workflows/qa.yml` runs on pull requests:
+`.github/workflows/qa.yml` runs on pull requests and on every change to `main`:
 
 | Tool | What it catches |
 | --- | --- |
