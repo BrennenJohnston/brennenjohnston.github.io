@@ -239,7 +239,8 @@ The published statement, including known exceptions, is at [/accessibility/](acc
 | Tool | What it catches |
 | --- | --- |
 | html-proofer | Broken internal links, missing images, missing alt text |
-| pa11y-ci (axe-core + HTML_CodeSniffer) | WCAG 2.2 AA violations in the built pages |
+| pa11y-ci (axe-core + HTML_CodeSniffer) | WCAG 2.0 and 2.1 AA violations in the built pages |
+| pa11y-ci again, with `.pa11yci-target-size` (axe-core only) | Buttons and links smaller than WCAG 2.2 AA allows |
 | html-validate | Invalid markup |
 
 External links are checked by a separate weekly job, because Thingiverse, MakerWorld, and Printables block datacenter IP addresses and would fail every pull request for reasons unrelated to the change.
