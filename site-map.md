@@ -10,7 +10,7 @@ permalink: /site-map/
 {%- assign groups = "ready|ready-to-print|Ready to print,prototype|work-in-progress|Work in progress,custom|custom-builds|Custom one-off builds" | split: "," -%}
 {%- assign hub = "tactile-map-guide.md,guides/onshape-quick-start.md" | split: "," -%}
 {%- assign about_site = "accessibility.md,sounds.md,player.html,credits.md,secrets.html" | split: "," -%}
-<p>Every page on this site, set out as folders.</p>
+<p>Every page on this site, set out as folders. A category without projects is left out until it has one.</p>
 <ul class="tree-view has-connector" role="list">
   <li><a href="{{ '/' | relative_url }}"><img src="{{ sheet }}" alt="" width="24" height="24">Home</a></li>
   <li><a href="{{ '/projects/' | relative_url }}"><img src="{{ folder }}" alt="" width="24" height="24">Projects</a>
@@ -29,6 +29,8 @@ permalink: /site-map/
       <li><a href="{{ '/projects/' | relative_url }}#browse-by-category"><img src="{{ folder }}" alt="" width="24" height="24">Browse by category</a>
         <ul role="list">
           {%- for c in site.data.categories -%}
+          {%- assign in_cat = site.projects | where_exp: "p", "p.categories contains c.slug" -%}
+          {%- if in_cat.size == 0 -%}{%- continue -%}{%- endif -%}
           <li><a href="{{ c.url | relative_url }}"><img src="{{ sheet }}" alt="" width="24" height="24">{{ c.name }}</a></li>
           {%- endfor -%}
         </ul>

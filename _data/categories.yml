@@ -15,15 +15,15 @@
   url: /projects/category/computer-access/
   icon: /assets/images/icons/nuvola/apps-input_devices_settings.png
 - slug: gaming-recreation
-  name: "Gaming recreation"
+  name: "Gaming and recreation"
   url: /projects/category/gaming-recreation/
   icon: /assets/images/icons/nuvola/apps-package_games.png
 - slug: eating-drinking
-  name: "Eating drinking"
+  name: "Eating and drinking"
   url: /projects/category/eating-drinking/
   icon: /assets/images/icons/nuvola/apps-kteatime.png
 - slug: writing-drawing
-  name: "Writing drawing"
+  name: "Writing and drawing"
   url: /projects/category/writing-drawing/
   icon: /assets/images/icons/nuvola/apps-kwrite.png
 - slug: other

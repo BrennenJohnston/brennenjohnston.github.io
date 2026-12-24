@@ -113,7 +113,7 @@ The same goes for links you write in the body text.
 - `status` must be exactly `ready`, `prototype`, or `custom`, nothing else.
 - Every image needs alt text describing what's visible. Never leave `cover_alt` empty.
 - Dates use the `YYYY-MM-DD` format.
-- Categories come from the controlled list: `daily-living`, `eating-drinking`, `communication`, `computer-access`, `gaming-recreation`, `mobility`, `writing-drawing`, `other`.
+- Categories come from the controlled list: `daily-living`, `eating-drinking`, `communication`, `computer-access`, `gaming-recreation`, `mobility`, `writing-drawing`, `other`. The site's lists leave out a category until a project uses it.
 - If a new category is ever added to that controlled list, create its matching page under `projects/category/` **in the same commit**: copy an existing one, change the three lines in its front matter. Without it, the category link on every card 404s.
 - In text fields containing a colon (`:`) or quote marks, wrap the whole value in double quotes, like the `cover_alt` examples above.
 - Spell out an abbreviation the first time a page uses it, with the short form in parentheses, as in "augmentative and alternative communication (AAC)". Braille displays show about 40 characters at a time, and a bare acronym costs the reader a guess.
