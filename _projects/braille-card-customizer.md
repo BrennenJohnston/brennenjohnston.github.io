@@ -61,6 +61,8 @@ This tool generates a printable braille card *model*. It is a different project 
 
 Charms are small bracelet pieces carrying one braille letter each, for braille name bracelets and wearable braille labels. The tool orients each charm on its side for better dot quality and rotates the braille so the charms read correctly once they are on a bracelet.
 
+Charms are small enough to choke on, and one can come off a bracelet. They are not for children under 3, or for anyone who puts objects in their mouth.
+
 For charms carrying picture symbols instead of braille, see the separate [Charm Designer]({{ '/projects/picture-charm-customizer/' | relative_url }}).
 
 ## Two ways to use it

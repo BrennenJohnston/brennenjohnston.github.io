@@ -45,6 +45,10 @@ This is a separate tool from the braille charms in the [Braille Card Designer]({
 
 A drawing editor is built in: it shows how the design will print, flags shapes too thin or too small to print at charm size, and can remove them until the design prints reliably.
 
+## Safety
+
+Charms are small enough to choke on, and one can come off a bracelet. They are not for children under 3. If the person who will wear them puts objects in their mouth, choose another kind of prompt.
+
 ## Where it came from
 
 This design started as a request to recreate a discontinued AAC (augmentative and alternative communication) product called a "Q-Charm", a bracelet of small picture charms used for communication and task prompts.

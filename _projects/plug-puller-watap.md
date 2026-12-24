@@ -17,3 +17,9 @@ The Plug Puller is an assistive tool for people with limited grip strength or ha
 This is the original fixed-size design: print it, attach it to your plug, and it's ready to use. It's part of WATAP's free 3D-printed assistive technology catalog. Washington state residents can [request a printed copy for free](https://watap.org/3d-printed-assistive-technology), and anyone can download and print their own from the links above.
 
 For an adjustable version you can size to your own plug and hand, see the [Parametric Plug Puller]({{ '/projects/plug-puller/' | relative_url }}).
+
+## Safety
+
+- Do not use it on a damaged cord, a cracked plug, or a plug that is warm to the touch. A warm plug or outlet can be a fire hazard, so stop using it and have it checked.
+- Pull straight back, away from the outlet, never sideways.
+- If the tool cracks, stop using it and print a new one.
