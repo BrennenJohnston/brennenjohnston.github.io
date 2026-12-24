@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Site map
+description: "Every page on this site, set out as folders."
 permalink: /site-map/
 ---
 {%- assign sorted = site.projects | sort: "date" | reverse -%}

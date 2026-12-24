@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Projects
+description: "3D-printed assistive technology projects: designs that are ready to print, works in progress, and one-off builds made for a specific person."
 nav_icon: /assets/images/icons/nuvola/filesystems-folder.png
 permalink: /projects/
 ---

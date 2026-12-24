@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Collaborations
+description: "The agencies, universities, maker organizations and people behind the projects on this site, and what each collaboration has produced."
 nav_icon: /assets/images/icons/nuvola/apps-kdmconfig.png
 permalink: /collaborations/
 redirect_from:

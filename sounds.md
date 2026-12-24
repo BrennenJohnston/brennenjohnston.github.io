@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Sounds
+description: "Every sound this site can make, with a player and captions for each, the person who recorded it, and how to turn the sounds on."
 permalink: /sounds/
 ---
 This site makes a few short sounds when you press or scroll, so that you can hear what you just did. Every sound is a recording of a real thing, made by a person and shared for others to use. None was made by a computer.

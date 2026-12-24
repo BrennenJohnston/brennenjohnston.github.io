@@ -40,6 +40,13 @@ defaults:
     values:
       layout: project
       scene: projects
+  # The picture shown when someone shares a page that has none of its own. For pages only: a project
+  # without a photo would otherwise show this one on its card.
+  - scope:
+      path: ""
+      type: pages
+    values:
+      image: /assets/images/projects/plug-puller/stage-pull-standard-plug.jpg
   - scope:
       path: projects.md
     values:
