@@ -6,5 +6,6 @@
 <li><a href="{{ link.url }}" rel="noopener">{{ link.label }}</a></li>
 {%- endfor -%}
 </ul>
+{% if page.license %}<p><strong>License:</strong> {{ page.license }}</p>{% endif %}
 </section>
 {% endif %}
