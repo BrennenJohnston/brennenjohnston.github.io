@@ -1,9 +1,12 @@
 # The size in pixels of every project photo, so a page can hold each photo's space before it loads.
 # The project cards and project pages read it. A photo missing here still shows, just without the
 # held space; to add one, copy an entry below with the photo's path, width and height.
+# small: a copy of a cover photo, 640 px wide, that the project cards show instead, so pages load faster.
+# It is optional: without it, the cards show the photo itself.
 "/assets/images/projects/braille-card-embosser/cover.png":
   width: 720
   height: 720
+  small: /assets/images/projects/braille-card-embosser/cover-small.jpg
 "/assets/images/projects/braille-card-embosser/embosser-01.jpg":
   width: 1600
   height: 900
@@ -28,6 +31,7 @@
 "/assets/images/projects/braille-card-embosser-v2/finished-standing.jpg":
   width: 1280
   height: 853
+  small: /assets/images/projects/braille-card-embosser-v2/finished-standing-small.jpg
 "/assets/images/projects/braille-card-embosser-v2/finished-with-embossed-card.jpg":
   width: 1600
   height: 1066
@@ -49,9 +53,11 @@
 "/assets/images/projects/braille-learning-board/braille-board.jpg":
   width: 1024
   height: 576
+  small: /assets/images/projects/braille-learning-board/braille-board-small.jpg
 "/assets/images/projects/braille-sign-maker/braille-sign-customizer.jpg":
   width: 1600
   height: 789
+  small: /assets/images/projects/braille-sign-maker/braille-sign-customizer-small.jpg
 "/assets/images/projects/braille-sign-maker/braille-sign-printed.jpg":
   width: 1600
   height: 903
@@ -61,12 +67,15 @@
 "/assets/images/projects/bumpmesh-texture-tests/bumpmesh-texture-tests.jpg":
   width: 1600
   height: 1143
+  small: /assets/images/projects/bumpmesh-texture-tests/bumpmesh-texture-tests-small.jpg
 "/assets/images/projects/car-seat-unbuckle-aid/child-seat-unbuckler.jpg":
   width: 1200
   height: 1200
+  small: /assets/images/projects/car-seat-unbuckle-aid/child-seat-unbuckler-small.jpg
 "/assets/images/projects/click-me-switch/click-me-switch-01.jpg":
   width: 1600
   height: 900
+  small: /assets/images/projects/click-me-switch/click-me-switch-01-small.jpg
 "/assets/images/projects/click-me-switch/click-me-switch-02.jpg":
   width: 1600
   height: 900
@@ -91,6 +100,7 @@
 "/assets/images/projects/door-button-reacher/door-reacher-full.jpg":
   width: 901
   height: 1600
+  small: /assets/images/projects/door-button-reacher/door-reacher-full-small.jpg
 "/assets/images/projects/door-button-reacher/door-reacher-grip.jpg":
   width: 901
   height: 1600
@@ -103,21 +113,25 @@
 "/assets/images/projects/echo-input-guard/echo-guard-installed.jpg":
   width: 1600
   height: 913
+  small: /assets/images/projects/echo-input-guard/echo-guard-installed-small.jpg
 "/assets/images/projects/echo-input-guard/echo-guard-masking.jpg":
   width: 1600
   height: 901
 "/assets/images/projects/elevator-button-learning-tool/elevator-buttons-print.jpg":
   width: 1024
   height: 576
+  small: /assets/images/projects/elevator-button-learning-tool/elevator-buttons-print-small.jpg
 "/assets/images/projects/fidget-rings/fidget-rings-2.jpg":
   width: 1200
   height: 1200
 "/assets/images/projects/fidget-rings/fidget-rings.jpg":
   width: 1098
   height: 1098
+  small: /assets/images/projects/fidget-rings/fidget-rings-small.jpg
 "/assets/images/projects/lorenz-attractor/lorenz-attractor-01.jpg":
   width: 1600
   height: 1200
+  small: /assets/images/projects/lorenz-attractor/lorenz-attractor-01-small.jpg
 "/assets/images/projects/lorenz-attractor/lorenz-attractor-02.jpg":
   width: 1600
   height: 1200
@@ -130,6 +144,7 @@
 "/assets/images/projects/pedxarm/pedxarm-01.jpg":
   width: 1600
   height: 900
+  small: /assets/images/projects/pedxarm/pedxarm-01-small.jpg
 "/assets/images/projects/pedxarm/pedxarm-02.jpg":
   width: 1171
   height: 1171
@@ -163,12 +178,14 @@
 "/assets/images/projects/plug-puller/stage-pull-standard-plug.jpg":
   width: 1600
   height: 1067
+  small: /assets/images/projects/plug-puller/stage-pull-standard-plug-small.jpg
 "/assets/images/projects/plug-puller/stage-zip-ties-threaded.jpg":
   width: 1600
   height: 1067
 "/assets/images/projects/plug-puller-watap/plug-puller.jpg":
   width: 1200
   height: 1200
+  small: /assets/images/projects/plug-puller-watap/plug-puller-small.jpg
 "/assets/images/projects/tactile-maps/adhesive-mounting.jpg":
   width: 1600
   height: 901
@@ -184,6 +201,7 @@
 "/assets/images/projects/tactile-maps/station-map-set.jpg":
   width: 1600
   height: 901
+  small: /assets/images/projects/tactile-maps/station-map-set-small.jpg
 "/assets/images/projects/tactile-maps/symbol-key-cad.jpg":
   width: 1600
   height: 766
@@ -193,3 +211,4 @@
 "/assets/images/projects/unbuckler-v2/unbuckler-v2-prototypes.jpg":
   width: 1600
   height: 1143
+  small: /assets/images/projects/unbuckler-v2/unbuckler-v2-prototypes-small.jpg

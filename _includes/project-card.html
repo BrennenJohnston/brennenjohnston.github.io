@@ -10,7 +10,8 @@
       badge, a date, and a summary. The described version of this image is on the
       project page, which reads the same cover_alt front matter.
     {%- endcomment -%}
-    <img src="{{ p.cover_image | relative_url }}" alt="" width="{{ site.data.image-sizes[p.cover_image].width }}" height="{{ site.data.image-sizes[p.cover_image].height }}" loading="lazy">
+    {%- assign size = site.data.image-sizes[p.cover_image] -%}
+    <img src="{{ size.small | default: p.cover_image | relative_url }}" alt="" width="{{ size.width }}" height="{{ size.height }}" loading="lazy">
     {%- endif -%}
     {%- assign status = site.data.statuses | where: "slug", p.status | first -%}
     <p><strong>{{ status.name }}</strong></p>
