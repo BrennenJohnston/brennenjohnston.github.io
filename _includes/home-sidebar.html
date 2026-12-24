@@ -2,12 +2,12 @@
   <section class="small" aria-labelledby="sidebar-updates">
     <div class="window glass active">
       <div class="title-bar">
-        <div class="title-bar-text"><h2 id="sidebar-updates">Project update log</h2></div>
+        <div class="title-bar-text"><h2 id="sidebar-updates">Earlier projects</h2></div>
       </div>
       <div class="window-body has-space">
         {%- assign updates = site.projects | sort: "date" | reverse -%}
         <ul class="post-list" role="list">
-          {%- for post in updates limit: 6 -%}
+          {%- for post in updates limit: 6 offset: 3 -%}
           <li>
             <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
             <span class="post-meta">{{ post.date | date: "%b %d, %Y" }}</span>
