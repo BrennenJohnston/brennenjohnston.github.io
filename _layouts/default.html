@@ -10,7 +10,7 @@
 
     <a class="a11y-kb-only" href="#main">Skip to main content</a>
 
-    <div class="container">
+    <div class="container columns">
 
     {%- include header.html -%}
 
@@ -20,6 +20,11 @@
         {{ content }}
       </div>
     </main>
+
+    <div class="small">
+      {%- include music-player.html -%}
+      {%- include clock.html -%}
+    </div>
 
     </div>
 

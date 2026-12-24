@@ -46,7 +46,7 @@ This site plays short sounds when you press a button or a link, point at a butto
 
 Moving keyboard focus makes no sound, so the site does not talk over a screen reader, and nothing is told by sound alone. The [sounds page]({{ '/sounds/' | relative_url }}) lists every sound, when it plays, and what you get without it.
 
-Every page also has a small music player under the menu; nothing plays until you press Play, and it can pop out into a small window of its own. Its buttons and sliders work with a keyboard and a screen reader, and turning sounds off pauses it.
+Every page also has a small music player after the content, which wide screens show under the menu; nothing plays until you press Play, and it can pop out into a small window of its own. Its buttons and sliders work with a keyboard and a screen reader, and turning sounds off pauses it.
 
 ## Motion
 
