@@ -5,8 +5,8 @@ status: prototype
 categories: [communication, computer-access]
 license: GPL-3.0-or-later. You may use, change and share it. If you share a changed version, it must be under the same license.
 description: "A free web app that runs OpenSCAD customizers in your browser: type text, preview in 3D, download and print, no install needed."
-image: /assets/images/projects/braille-sign-maker/braille-sign-customizer.jpg
-cover_alt: "The Braille Card Designer in the OpenSCAD Assistive Forge web app with the Braille Sign tool open. On the left, the text CREATE Tinker Tuesday, English (UEB) Grade 2 contracted braille and a braille preview of the line; on the right, a yellow 3D preview seen from above of a sign plate reading CREATE TINKER TUESDAY in raised capitals, with a narrow braille plate in front of it."
+image: /assets/images/projects/openscad-assistive-forge/start-page.png
+cover_alt: "The start page of the OpenSCAD Assistive Forge web app. Under a yellow bar with the app's name are two boxes: Open or start a project, with an area to drop a file, and Saved Projects, which is empty."
 links:
   - label: Live app (openscad-assistive-forge.pages.dev)
     url: https://openscad-assistive-forge.pages.dev/

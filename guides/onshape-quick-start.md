@@ -4,22 +4,28 @@ title: Onshape CAD Quick Start Guide
 description: "Go from no CAD experience to your first 3D-printable part with Onshape, a computer-aided design tool that runs in the browser."
 permalink: /guides/onshape/
 ---
-New to CAD (computer-aided design)? This quick start takes you from zero to your first 3D-printable, parametric part using Onshape, a free, browser-based CAD tool that runs on any web-connected device.
+New to CAD (computer-aided design)? This quick start takes you from zero to your first 3D-printable, parametric part using Onshape, a CAD tool that runs in the browser.
 
 ## What you'll do in this quick start
 
-1. Create a free education account (private projects, cloud-native CAD).
+1. Create a free account.
 2. Learn the layout basics and the core sketch-to-feature workflow from a short video series.
 3. Get 3D-printing basics so you can fabricate your first part.
 4. Learn variables for parametric designs: change one value and the whole model updates.
 
-## Step 1: Get started (free, education plan)
+## Step 1: Get a free account
 
-1. Go to the [Onshape Education page](https://www.onshape.com/en/education).
-2. Click "Create a Student Account" and [complete signup](https://www.onshape.com/en/education/sign-up).
-3. [Open Onshape in your browser](https://www.onshape.com/en/); there's nothing to install.
+Onshape has two free plans. Both are for noncommercial use only.
 
-**Why this software?** Onshape's student plan is free and designed for learning at any level. It's also cloud-native, so it runs on any web-connected device without needing a high-end computer.
+- **Free plan:** for anyone. Every document you make is public, and other people may use it.
+- **Education plan:** for students, teachers, and mentors of student programs. Your documents are not made public automatically.
+
+For a personal project, I would start with the Free plan.
+
+1. Sign up for the [Free plan](https://www.onshape.com/en/products/free) or the [education plan](https://www.onshape.com/en/education/sign-up).
+2. [Open Onshape in your browser](https://www.onshape.com/en/); there's nothing to install.
+
+**Why this software?** Onshape is cloud-native, so it runs on any web-connected device without needing a high-end computer.
 
 ## Step 2: Learn the basics (UI, sketches, features)
 
@@ -48,12 +54,3 @@ Tips before your first print:
 - Explore more beginner tips and practice parts on YouTube (search "Onshape beginner tips").
 - Take Onshape's free micro-course on [variables and expressions](https://learn.onshape.com/courses/variables-and-expressions) for deeper skills.
 - Take on an assistive technology challenge: [Makers Making Change design challenges](https://www.makersmakingchange.com/design-challenges).
-
-## Quick links (same as above)
-
-- [Onshape home](https://www.onshape.com/en/)
-- [Education plan](https://www.onshape.com/en/education) and [signup](https://www.onshape.com/en/education/sign-up)
-- [Beginner playlist (YouTube)](https://www.youtube.com/playlist?list=PLxmrkna-ixrIQmsPR3MITi4Ru1bnMH4-l)
-- [Variables video (YouTube)](https://www.youtube.com/watch?v=EibLkfW-Ot4)
-- [Variables documentation](https://cad.onshape.com/help/Content/variable.htm)
-- [3D Printing 101 (YouTube)](https://www.youtube.com/watch?v=2vFdwz4U1VQ)
