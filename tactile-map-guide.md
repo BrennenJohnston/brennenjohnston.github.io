@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Tactile Map Making Quick Reference Guide
+description: "Measurements for 3D-printed tactile maps: raised letters, spacing, finish and contrast, braille, line depths and station symbols."
 permalink: /tactile-map-guide/
 ---
 This guide is a working draft, and feedback is welcome. It is also available as a [PDF]({{ '/assets/docs/tactile-map-guide.pdf' | relative_url }}). This page was corrected on 24 December 2026 and is newer than the PDF, so use the numbers here where the two differ. The PDF's figures are not reproduced here; what they show is written into the text.

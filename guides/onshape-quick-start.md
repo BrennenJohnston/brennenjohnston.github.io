@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Onshape CAD Quick Start Guide
+description: "Go from no CAD experience to your first 3D-printable part with Onshape, a computer-aided design tool that runs in the browser."
 permalink: /guides/onshape/
 ---
 New to CAD (computer-aided design)? This quick start takes you from zero to your first 3D-printable, parametric part using Onshape, a free, browser-based CAD tool that runs on any web-connected device.

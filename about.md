@@ -1,6 +1,7 @@
 ---
 layout: page
 title: About
+description: "Brennen Johnston leads WATAP's 3D Printed Assistive Technology Program, which gives Washington state residents free 3D-printed assistive devices."
 nav_icon: /assets/images/icons/nuvola/apps-personal.png
 permalink: /about/
 ---

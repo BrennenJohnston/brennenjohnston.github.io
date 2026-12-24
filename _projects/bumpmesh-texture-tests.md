@@ -3,8 +3,8 @@ title: BumpMesh Texture Experiments
 date: 2026-02-01
 status: prototype
 categories: [mobility]
-summary: Test prints exploring the BumpMesh tool for applying tactile textures, early work that will feed into tactile map making.
-cover_image: /assets/images/projects/bumpmesh-texture-tests/bumpmesh-texture-tests.jpg
+description: Test prints exploring the BumpMesh tool for applying tactile textures, early work that will feed into tactile map making.
+image: /assets/images/projects/bumpmesh-texture-tests/bumpmesh-texture-tests.jpg
 cover_alt: "Four 3D-printed rings on a cutting mat, each with a different surface texture: a woven-band ring, two rings with bumpy rock-like textures, and a ridged spinner ring."
 help_wanted: "If you've used BumpMesh, I'd love to hear which texture settings hold up best in fused deposition modeling (FDM) printing and feel clearest by touch."
 ---

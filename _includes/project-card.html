@@ -4,19 +4,19 @@
     <div class="title-bar-text"><h3><a class="post-link" href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h3></div>
   </div>
   <div class="window-body has-space">
-    {%- if p.cover_image -%}
+    {%- if p.image -%}
     {%- comment -%}
       Decorative here on purpose: the card already carries a title link, a status
       badge, a date, and a summary. The described version of this image is on the
       project page, which reads the same cover_alt front matter.
     {%- endcomment -%}
-    {%- assign size = site.data.image-sizes[p.cover_image] -%}
-    <img src="{{ size.small | default: p.cover_image | relative_url }}" alt="" width="{{ size.width }}" height="{{ size.height }}" loading="lazy">
+    {%- assign size = site.data.image-sizes[p.image] -%}
+    <img src="{{ size.small | default: p.image | relative_url }}" alt="" width="{{ size.width }}" height="{{ size.height }}" loading="lazy">
     {%- endif -%}
     {%- assign status = site.data.statuses | where: "slug", p.status | first -%}
     <p><strong>{{ status.name }}</strong></p>
     <p class="post-meta">{{ p.date | date: "%B %Y" }}</p>
-    <p>{{ p.summary }}</p>
+    <p>{{ p.description }}</p>
     {%- if p.categories.size > 0 -%}
     <p>Categories:</p>
     <ul class="post-list">

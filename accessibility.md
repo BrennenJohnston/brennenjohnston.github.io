@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Accessibility Statement
+description: "How this site is made to work for people with disabilities, how far it meets WCAG 2.2 level AA, its known gaps, and how to report a barrier."
 permalink: /accessibility/
 ---
 This statement was written using the [W3C WAI Accessibility Statement Generator](https://www.w3.org/WAI/planning/statements/).

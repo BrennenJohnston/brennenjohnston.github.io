@@ -3,8 +3,8 @@ title: Ergonomic Child Car Seat Unbuckler v2 and v3
 date: 2026-05-01
 status: prototype
 categories: [daily-living]
-summary: An ergonomic redesign of the child car seat unbuckle aid, with a rounded keyhole grip and textured surfaces for a more secure hold with less effort.
-cover_image: /assets/images/projects/unbuckler-v2/unbuckler-v2-prototypes.jpg
+description: An ergonomic redesign of the child car seat unbuckle aid, with a rounded keyhole grip and textured surfaces for a more secure hold with less effort.
+image: /assets/images/projects/unbuckler-v2/unbuckler-v2-prototypes.jpg
 cover_alt: "Five 3D-printed car seat unbuckler prototypes in green, blue, and white on a cutting mat: keyhole-shaped handles with a press tab, some with textured grips."
 links:
   - label: "Download the Ergonomic Child Car Seat Unbuckler v2 and v3 on Thingiverse"

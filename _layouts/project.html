@@ -20,8 +20,8 @@ layout: default
           </time></p>
       {%- assign status = site.data.statuses | where: "slug", page.status | first -%}
       <p>{{ status.name }}</p>
-      {%- if page.cover_image -%}
-      <img src="{{ page.cover_image | relative_url }}" alt="{{ page.cover_alt | escape }}" width="{{ site.data.image-sizes[page.cover_image].width }}" height="{{ site.data.image-sizes[page.cover_image].height }}">
+      {%- if page.image -%}
+      <img src="{{ page.image | relative_url }}" alt="{{ page.cover_alt | escape }}" width="{{ site.data.image-sizes[page.image].width }}" height="{{ site.data.image-sizes[page.image].height }}">
       {%- endif -%}
       {%- include project-links.html -%}
       {%- if page.status == "prototype" -%}

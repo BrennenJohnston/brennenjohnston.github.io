@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Resource Hub
+description: "A curated list of do-it-yourself assistive technology resources: maker communities, design tools, getting started guides and documentation standards."
 nav_icon: /assets/images/icons/nuvola/apps-bookcase.png
 permalink: /resources/
 bubbles: true

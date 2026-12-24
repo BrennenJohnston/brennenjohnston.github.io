@@ -15,7 +15,7 @@
     <div class="title-bar-text"><h1>{{ page.title }}</h1></div>
   </div>
   <div class="window-body has-space">
-    <p>{{ page.intro }}</p>
+    <p>{{ page.description }}</p>
     {% if in_cat.size == 0 %}
     <p>No projects in this category yet: <a href="{{ '/projects/' | relative_url }}">browse all projects</a>.</p>
     {% else %}

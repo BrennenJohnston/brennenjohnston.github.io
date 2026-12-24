@@ -3,8 +3,8 @@ title: PedXarm (Railroad Crossing Model)
 date: 2026-05-10
 status: prototype
 categories: [mobility]
-summary: A 3D-printed scale model of a railroad crossing with crossbuck signs, lights, and movable crossing arms.
-cover_image: /assets/images/projects/pedxarm/pedxarm-01.jpg
+description: A 3D-printed scale model of a railroad crossing with crossbuck signs, lights, and movable crossing arms.
+image: /assets/images/projects/pedxarm/pedxarm-01.jpg
 cover_alt: "3D-printed model of a railroad crossing: a gray track base with a white crossbuck sign reading RAILROAD CROSSING, two red lights, and striped crossing arms lowered across the track."
 gallery:
   - image: /assets/images/projects/pedxarm/pedxarm-02.jpg

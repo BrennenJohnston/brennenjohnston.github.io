@@ -3,8 +3,8 @@ title: 3D-Printed Tactile Maps for Train Stations
 date: 2026-03-01
 status: prototype
 categories: [mobility]
-summary: Hybrid 3D-printed tactile station maps with a detachable Velcro symbol key, developed with Sound Transit and Portland State University.
-cover_image: /assets/images/projects/tactile-maps/station-map-set.jpg
+description: Hybrid 3D-printed tactile station maps with a detachable Velcro symbol key, developed with Sound Transit and Portland State University.
+image: /assets/images/projects/tactile-maps/station-map-set.jpg
 cover_alt: "Set of white tactile station maps with raised lines, symbols, and large-print labels such as SEATAC OVERVIEW and PARKING LEVEL 4, next to a stack of labeled symbol key cards."
 links:
   - label: Tactile Map Making Quick Reference Guide (draft)

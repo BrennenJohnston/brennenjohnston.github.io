@@ -3,8 +3,8 @@ title: Plug Puller - Assistive Technology Solution from WATAP
 date: 2024-01-15
 status: ready
 categories: [daily-living]
-summary: A simple fixed-size printed handle that grips an electrical plug so it can be pulled from the outlet without straining fingers or cords.
-cover_image: /assets/images/projects/plug-puller-watap/plug-puller.jpg
+description: A simple fixed-size printed handle that grips an electrical plug so it can be pulled from the outlet without straining fingers or cords.
+image: /assets/images/projects/plug-puller-watap/plug-puller.jpg
 cover_alt: "Two flat black 3D-printed plug puller plates on carpet, each a triangular frame with two large round finger holes, mounting holes, and a slot; the left plate is embossed with WATAP."
 links:
   - label: "Download the Plug Puller - Assistive Technology Solution from WATAP on Thingiverse"
