@@ -141,6 +141,10 @@
 "/assets/images/projects/lorenz-attractor/lorenz-attractor-04.jpg":
   width: 1600
   height: 1200
+"/assets/images/projects/openscad-assistive-forge/start-page.png":
+  width: 1600
+  height: 900
+  small: /assets/images/projects/openscad-assistive-forge/start-page-small.jpg
 "/assets/images/projects/pedxarm/pedxarm-01.jpg":
   width: 1600
   height: 900
