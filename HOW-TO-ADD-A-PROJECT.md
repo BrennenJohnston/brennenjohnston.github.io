@@ -111,7 +111,7 @@ The same goes for links you write in the body text.
 ## Rules that keep the site healthy
 
 - `status` must be exactly `ready`, `prototype`, or `custom`, nothing else.
-- Every image needs alt text describing what's visible. Never leave `cover_alt` empty.
+- Every image needs alt text describing what's visible. Never leave `cover_alt` empty. Keep it to a sentence or two, and put further detail in the caption or the text: a screen reader user can't pause inside alt text.
 - Dates use the `YYYY-MM-DD` format.
 - Categories come from the controlled list: `daily-living`, `eating-drinking`, `communication`, `computer-access`, `gaming-recreation`, `mobility`, `writing-drawing`, `other`. The site's lists leave out a category until a project uses it.
 - If a new category is ever added to that controlled list, create its matching page under `projects/category/` **in the same commit**: copy an existing one, change the three lines in its front matter. Without it, the category link on every card 404s.
