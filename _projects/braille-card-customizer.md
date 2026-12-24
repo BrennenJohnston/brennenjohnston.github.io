@@ -73,4 +73,4 @@ Each shape is an ordinary OpenSCAD file, and each one works two ways:
 1. **In the browser, no install needed.** Open the [OpenSCAD Assistive Forge]({{ '/projects/openscad-assistive-forge/' | relative_url }}) web app, pick the shape, type your text, preview it in 3D, and download the STL (stereolithography) model file.
 2. **In desktop OpenSCAD.** Download the file and use OpenSCAD's built-in Customizer panel offline. The three variants live in three separate repositories: [`Braille_Sign_STL_Generator.scad`](https://github.com/BrennenJohnston/braille-sign-openscad), [`Braille_Wedge_Card_STL_Generator.scad`](https://github.com/BrennenJohnston/braille-wedge-card-openscad), and [`Braille_Charm_STL_Generator.scad`](https://github.com/BrennenJohnston/braille-charm-openscad).
 
-If you print with it, feedback on braille readability from your printer is especially welcome; share it on the model pages linked above.
+If you print with it, feedback on braille readability from your printer is especially welcome. Please open an issue on [this site's GitHub page](https://github.com/BrennenJohnston/brennenjohnston.github.io/issues), which needs a free GitHub account.
