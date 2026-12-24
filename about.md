@@ -4,7 +4,7 @@ title: About
 nav_icon: /assets/images/icons/nuvola/apps-personal.png
 permalink: /about/
 ---
-Hi, I'm Brennen! I lead the 3D Printed Assistive Technology Program for WATAP, providing [free 3D-printed assistive devices and resources to Washington state residents](https://watap.org/3d-printed-assistive-technology). I work to connect engineering, medicine, and the disability community, primarily through open-source design. You can learn more about WATAP's wider mission at [watap.org](https://watap.org/).
+Hi, I'm Brennen! I lead the 3D Printed Assistive Technology Program for WATAP, providing [free 3D-printed assistive devices and resources to Washington state residents](https://watap.org/3d-printed-assistive-technology). I work to connect engineering, medicine, and the disability community, primarily through openly shared designs. You can learn more about WATAP's wider mission at [watap.org](https://watap.org/).
 
 With over 25 years of hands-on maker experience, I've been exploring tools and materials since my childhood. My technical background includes time on a U.S. Army research and development team, undergraduate research with the Washington NASA Space Grant Consortium, and five years specializing in FDM (fused deposition modeling) 3D printing. Today, part of my time is spent growing an assistive technology maker network, connecting local student groups with continental and global maker communities so that no assistive design request has to wait on a single person's schedule. See the [collaborations page]({{ '/collaborations/' | relative_url }}) for who's involved.
 

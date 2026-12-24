@@ -8,12 +8,12 @@ nav_icon: /assets/images/icons/nuvola/apps-kfm_home.png
 <section class="full">
   <div class="window glass active">
     <div class="title-bar">
-      <div class="title-bar-text"><h1>Open-source 3D-printed assistive technology</h1></div>
+      <div class="title-bar-text"><h1>Free designs for 3D-printed assistive technology</h1></div>
     </div>
     <div class="window-body has-space">
       <p>Hi, I'm Brennen! I lead the 3D Printed Assistive Technology Program for WATAP, providing <a href="https://watap.org/3d-printed-assistive-technology" rel="noopener">free 3D-printed assistive devices and resources to Washington state residents</a>.</p>
-      <p>I work to connect engineering, medicine, and the disability community, primarily through open-source design.</p>
-      <p>Every design here is free to download, print, and adapt.</p>
+      <p>I work to connect engineering, medicine, and the disability community, primarily through openly shared designs.</p>
+      <p>Most designs here are free to download and print.</p>
       <ul role="list">
         <li><a href="{{ '/projects/#ready-to-print' | relative_url }}">Browse ready-to-print devices</a></li>
         <li><a href="{{ '/projects/#work-in-progress' | relative_url }}">See works in progress</a></li>
