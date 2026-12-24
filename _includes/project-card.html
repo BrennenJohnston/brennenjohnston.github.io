@@ -13,8 +13,8 @@
     <img src="{{ p.cover_image | relative_url }}" alt="" width="{{ site.data.image-sizes[p.cover_image].width }}" height="{{ site.data.image-sizes[p.cover_image].height }}" loading="lazy">
     {%- endif -%}
     {%- assign status = site.data.statuses | where: "slug", p.status | first -%}
-    <p>{{ status.name }}</p>
-    <span class="post-meta">{{ p.date | date: "%B %Y" }}</span>
+    <p><strong>{{ status.name }}</strong></p>
+    <p class="post-meta">{{ p.date | date: "%B %Y" }}</p>
     <p>{{ p.summary }}</p>
     {%- if p.categories.size > 0 -%}
     <p>Categories:</p>
