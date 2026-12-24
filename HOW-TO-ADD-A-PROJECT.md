@@ -10,8 +10,10 @@ You can do everything in this guide in your web browser at github.com: no softwa
 4. In the filename box, type a short name for your device, all lowercase, with hyphens instead of spaces, ending in `.md`. Example: `adaptive-spoon-grip.md`. This becomes the page address: `/projects/adaptive-spoon-grip/`.
 5. Copy the template below and paste it into the big text box.
 6. Fill in each field (explanations are in the comments).
-7. Click **"Commit changes..."** (green button), then **"Commit changes"** again in the dialog.
-8. Wait about 2 minutes. GitHub rebuilds the site automatically. Refresh your website and the new project appears on the Projects page.
+7. Click **"Commit changes..."** (green button). In the dialog, choose **"Create a new branch for this commit and start a pull request"**, then click **"Propose changes"**.
+8. On the next page, click **"Create pull request"**. GitHub now checks the whole site for broken links, accessibility problems and invalid markup. This takes about 3 minutes, or longer when other checks are waiting in line.
+9. When the check is green, click **"Merge pull request"**, then **"Confirm merge"**. If it is red, click the check's name to see what it found, then correct the file on the same branch: the check runs again by itself.
+10. Wait about 2 minutes. GitHub rebuilds the site automatically. Refresh your website and the new project appears on the Projects page.
 
 ## The template (copy everything between the lines)
 
@@ -120,12 +122,12 @@ The same goes for links you write in the body text.
 
 ## Editing or removing a project
 
-- **Edit**: open the file in `_projects`, click the **pencil icon** (top right of the file view), make changes, commit.
-- **Unpublish**: open the file, click the **"..."** menu → **"Delete file"**, commit. The page disappears on the next rebuild (about 2 minutes).
+- **Edit**: open the file in `_projects`, click the **pencil icon** (top right of the file view), make changes, then follow steps 7 to 10 above.
+- **Unpublish**: open the file, click the **"..."** menu → **"Delete file"**, then follow steps 7 to 9 above. The page disappears on the next rebuild (about 2 minutes).
 
 ## Troubleshooting
 
-- **Where do I see build status?** Repository → **Actions** tab. Every commit triggers a "pages build and deployment" run. Pull requests additionally run a "QA" check for broken links, accessibility problems, and invalid markup.
+- **Where do I see build status?** Repository → **Actions** tab. Every commit triggers a "pages build and deployment" run. Pull requests, and every change to `main`, also run a "QA" check for broken links, accessibility problems, and invalid markup.
 - **Red X?** The build failed: almost always a typo in the front matter (the section between the `---` lines). Check that every `:` has a space after it, quotes are closed, and the indentation of `links:` and `gallery:` entries matches the template exactly.
 - **Changes not showing?** Wait 2 minutes, then hard-refresh (Ctrl+F5). Check the Actions tab for a green check.
 - **Image not showing?** The path is case-sensitive and must start with `/assets/`. Compare the filename letter for letter.

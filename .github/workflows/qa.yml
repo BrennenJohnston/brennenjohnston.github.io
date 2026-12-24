@@ -1,11 +1,14 @@
 name: QA
 
-# Pull requests only, so the native GitHub Pages deploy is untouched. The
+# On pull requests, and on every change to main, for a change made without one.
+# The native GitHub Pages deploy does not wait for this check. The
 # external-link job runs on a schedule instead of on every pull request:
 # Thingiverse, MakerWorld, and Printables bot-block datacenter IP addresses, and
 # a red X on every pull request from a rate limiter teaches everyone to ignore CI.
 on:
   pull_request:
+  push:
+    branches: [main]
   schedule:
     - cron: "0 13 * * 1"
   workflow_dispatch:
@@ -32,7 +35,7 @@ jobs:
 
       - uses: actions/setup-node@v7
         with:
-          node-version: "20"
+          node-version: "24"
 
       - name: Build the site
         run: bundle exec jekyll build
@@ -64,9 +67,21 @@ jobs:
       # gradient and pseudo-element backgrounds make axe report "background could
       # not be determined" for literally every text node. Contrast is verified by
       # hand instead; the measured pairs are listed in the header comments of assets/css/borrowed/cyanobacteria.css and 7css.css.
-      - name: Check WCAG 2.2 AA with pa11y-ci
+      - name: Check WCAG 2.0 and 2.1 AA with pa11y-ci
         run: |
-          npx --yes pa11y-ci@3 \
+          npx --yes pa11y-ci@5 \
+            --sitemap http://127.0.0.1:8080/sitemap.xml \
+            --sitemap-find "https://brennenjohnston.github.io" \
+            --sitemap-replace "http://127.0.0.1:8080" \
+            --sitemap-exclude "\.pdf$"
+
+      # Of the rules that WCAG 2.2 added at level AA, axe can test one, the size
+      # of buttons and links, and leaves it off. It has its own settings file,
+      # because HTML_CodeSniffer stops with an error on a rule it does not know.
+      - name: Check the size of buttons and links (WCAG 2.2 AA) with pa11y-ci
+        run: |
+          npx --yes pa11y-ci@5 \
+            --config .pa11yci-target-size \
             --sitemap http://127.0.0.1:8080/sitemap.xml \
             --sitemap-find "https://brennenjohnston.github.io" \
             --sitemap-replace "http://127.0.0.1:8080" \
@@ -74,7 +89,7 @@ jobs:
 
   external-links:
     name: External links (weekly)
-    if: github.event_name != 'pull_request'
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

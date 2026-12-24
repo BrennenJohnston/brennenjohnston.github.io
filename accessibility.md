@@ -83,7 +83,7 @@ Despite my best efforts to ensure the accessibility of this site, there are some
 I assessed the accessibility of this site by the following approaches:
 
 - **Self-evaluation** against WCAG 2.2 level AA, including keyboard-only navigation, 400% zoom and 320 pixel reflow, Windows High Contrast Mode, and contrast measurement of every text and non-text pair used in the design.
-- **Automated testing in continuous integration.** Every proposed change runs html-proofer for broken links and missing alternative text, pa11y-ci (axe-core and HTML_CodeSniffer) against the built site for violations of WCAG 2.0 and 2.1 level AA, except color contrast, which is measured separately, and html-validate for markup validity.
+- **Automated testing in continuous integration.** Every proposed change runs html-proofer for broken links and missing alternative text, pa11y-ci (axe-core and HTML_CodeSniffer) against the built site for violations of WCAG 2.0 and 2.1 level AA and of the WCAG 2.2 rule for the size of buttons and links, except color contrast, which is measured separately, and html-validate for markup validity.
 - **A screen reader check of the sounds and the music player.** On 23 November 2026 the Sounds switch, the music player, its pop out window and the sounds page were checked with the NVDA screen reader, version 2026.2, on Windows in Chrome, and the switch and the player in Firefox as well. The check pressed through them with the keyboard and read NVDA's own record of what it said. No other screen reader has been tried yet.
 
 This site has not been evaluated by an external accessibility auditor and has no formal third-party accessibility certification.
