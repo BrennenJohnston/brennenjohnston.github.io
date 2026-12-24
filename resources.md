@@ -44,7 +44,7 @@ Here is my curated list of DIY (do it yourself) assistive technology resources a
 
 ## Submitting ideas to makers
 
-- [WATAP's Design Challenge Intake Form](https://forms.office.com/Pages/DesignPageV2.aspx?origin=NeoPortalPage&subpage=design&id=W9229i_wGkSZoBYqxQYL0hWbd9GaYGhOhlp2Mf6JlQhUOEhOQUZZNU1TSDJIUlg3NEs4U1M1VEVTRC4u): one form that combines the questions from local, North American, and global assistive technology makers' intake forms, so a single submission can reach a large group of makers.
+- [WATAP's Design Challenge Intake Form](https://forms.office.com/Pages/ResponsePage.aspx?id=W9229i_wGkSZoBYqxQYL0hWbd9GaYGhOhlp2Mf6JlQhUOEhOQUZZNU1TSDJIUlg3NEs4U1M1VEVTRC4u): one form that combines the questions from local, North American, and global assistive technology makers' intake forms, so a single submission can reach a large group of makers.
 
 ## Design tools
 
