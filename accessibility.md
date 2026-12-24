@@ -27,8 +27,10 @@ This site is **partially conformant with WCAG 2.2 level AA**. Partially conforma
 
 I welcome your feedback on the accessibility of this site. Please let me know if you encounter an accessibility barrier:
 
-- **On any project's model page.** Every project links to its listing on Printables, MakerWorld, or Thingiverse, and comments there reach me.
-- **On GitHub.** Open an issue at [github.com/BrennenJohnston](https://github.com/BrennenJohnston) against this site's repository or the repository for the design you are using.
+- **On a project's model page.** About half of the projects link to a listing on Printables, MakerWorld, or Thingiverse, and comments there reach me.
+- **On GitHub.** Open an issue in [this site's repository](https://github.com/BrennenJohnston/brennenjohnston.github.io/issues) or in the repository for the design you are using.
+
+Both ways need a free account on that site. For now, there is no way to reach me from here without one.
 
 I try to respond to accessibility feedback within five business days.
 
@@ -36,7 +38,7 @@ I try to respond to accessibility feedback within five business days.
 
 This site is designed to be compatible with current versions of Chrome, Edge, Firefox, and Safari on desktop and mobile, used with the screen readers, screen magnifiers, refreshable braille displays, speech input, and switch access built into or commonly used with those platforms.
 
-The site is plain HTML and CSS. Three small scripts add optional sounds, a music player, the Motion switch and a few secrets; every page except Secrets works the same without them, and content stays readable at 400% zoom and with a user stylesheet applied.
+The site is plain HTML and CSS. Four small scripts and two borrowed ones add optional sounds, a music player, the Motion switch, a clock and a few secrets; every page except Secrets works the same without them, and content stays readable at 400% zoom and with a user stylesheet applied.
 
 ## Sound
 
@@ -64,7 +66,7 @@ The site's typeface, M PLUS Rounded 1c, is served from this site under the SIL O
 
 ## Limitations and alternatives
 
-Despite my best efforts to ensure the accessibility of this site, there are some known limitations. Please contact me if you observe an issue not listed here.
+Despite my best efforts to ensure the accessibility of this site, there are some known limitations. If you find an issue not listed here, please tell me in one of the ways listed under [Feedback](#feedback).
 
 1. **The PDF version of the Tactile Map Making Quick Reference Guide is not accessible.** Its tags mark no headings or tables, and its figures have no text alternatives. The same guide is published as a [web page]({{ '/tactile-map-guide/' | relative_url }}), which has all of its text and describes what the figures show. Please use the web page with a screen reader, a braille display or a magnifier.
 
@@ -72,7 +74,7 @@ Despite my best efforts to ensure the accessibility of this site, there are some
 
 3. **Photographs of prototypes carry alt text but no long descriptions.** Gallery images describe what is visible in one or two sentences. For a photo where the fine detail matters to you, please ask and I will describe it in as much depth as you need.
 
-4. **Third-party model pages are outside my control.** Printables, MakerWorld, Thingiverse, and YouTube host the downloadable files, and their accessibility is set by those platforms. Every design is also published as source on GitHub, which can be browsed and downloaded as plain files.
+4. **Third-party model pages are outside my control.** Printables, MakerWorld, Thingiverse, and YouTube host the downloadable files, and their accessibility is set by those platforms. Some designs are also published as source on GitHub, which can be browsed and downloaded as plain files. For the others, the model page is the only place with the files.
 
 5. **Links inside sentences can be smaller than 44 by 44 pixels.** Links in the site's menu are at least 44 pixels tall, but a link inside a sentence keeps the size of its text. WCAG 2.2 allows this for links in a sentence, but they can still be hard to hit with a tremor or limited hand control. Zooming the page in makes them larger, and every link can be reached with the Tab key.
 
@@ -81,11 +83,11 @@ Despite my best efforts to ensure the accessibility of this site, there are some
 I assessed the accessibility of this site by the following approaches:
 
 - **Self-evaluation** against WCAG 2.2 level AA, including keyboard-only navigation, 400% zoom and 320 pixel reflow, Windows High Contrast Mode, and contrast measurement of every text and non-text pair used in the design.
-- **Automated testing in continuous integration.** Every proposed change runs html-proofer for broken links and missing alternative text, pa11y-ci (axe-core and HTML_CodeSniffer) against the built site for WCAG 2.2 AA violations, and html-validate for markup validity.
+- **Automated testing in continuous integration.** Every proposed change runs html-proofer for broken links and missing alternative text, pa11y-ci (axe-core and HTML_CodeSniffer) against the built site for violations of WCAG 2.0 and 2.1 level AA, except color contrast, which is measured separately, and html-validate for markup validity.
 - **A screen reader check of the sounds and the music player.** On 23 November 2026 the Sounds switch, the music player, its pop out window and the sounds page were checked with the NVDA screen reader, version 2026.2, on Windows in Chrome, and the switch and the player in Firefox as well. The check pressed through them with the keyboard and read NVDA's own record of what it said. No other screen reader has been tried yet.
 
 This site has not been evaluated by an external accessibility auditor and has no formal third-party accessibility certification.
 
 ## Date
 
-This statement was created on 27 July 2026 and updated on 10 December 2026.
+This statement was created on 27 July 2026 and updated on 24 December 2026.
