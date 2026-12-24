@@ -123,6 +123,8 @@
      closer, so that the longest title stays on one line, and the playlist's names at the start of their buttons.
    Added on 2026-12-24, approved by the owner: ledger lines L128 and L129, after the nav buttons' rules. From 61rem a grid keeps the two columns as
      they were, with the music player and the clock after the content in the page's order. Under that, the nav's buttons wrap in rows.
+   Added on 2026-12-24, approved by the owner: ledger line L131, two declarations in the breadcrumb's link rule and three rules after it, the
+     breadcrumb on one line.
 */
 
 /* start light mode styling */
@@ -498,7 +500,11 @@ body:not(.show-desktop) #desktop-button::after { display: none; }
 .window-body { border-radius: 8px; }
 .site-footer .wrapper { background: var(--pane); border: var(--edge); border-radius: 12px; padding: 8px 12px; }
 nav[aria-label="Breadcrumb"] { background: var(--pane); }
-nav[aria-label="Breadcrumb"] a { background: none; }
+nav[aria-label="Breadcrumb"] a { background: none; display: inline-block; text-decoration: underline; }
+/* the breadcrumb on one line where it fits, with an arrow between its parts that is not read out (L131) */
+nav[aria-label="Breadcrumb"] ol { display: flex; flex-wrap: wrap; align-items: center; list-style: none; margin: 0; padding: 0; }
+nav[aria-label="Breadcrumb"] li + li::before { content: "›"; content: "›" / ""; }
+nav[aria-label="Breadcrumb"] li[aria-current]::before { margin-inline-end: calc(5px + 0.75rem); }
 .window-body nav { background: none; }
 .window-body nav a { background: rgba(0,0,0,0.12); border: 1px solid rgba(255,255,255,0.55); }
 .site-footer section, .window-body section { background: none; box-shadow: none; }
