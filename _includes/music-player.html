@@ -14,13 +14,16 @@
         <button type="button" id="music-next"><img src="{{ '/assets/images/icons/nuvola/actions-player_end.png' | relative_url }}" alt="" width="24" height="24"><span class="a11y-sr-only">Next</span></button>
       </div>
       <p id="music-waiting" hidden>Your browser is waiting for you to start the music. Press play on a track.</p>
-      <p class="music-volume"><label for="music-volume">Volume</label> <input type="range" id="music-volume" min="0" max="100" step="5" value="50"></p>
+      <p class="music-volume"><label for="music-volume">Volume</label> <input type="range" id="music-volume" min="0" max="100" step="5" value="100"></p>
       <details class="music-playlist">
         <summary>Playlist</summary>
         <ol class="music-list">
         <li><button type="button" data-title="Wallpaper" data-seconds="220">Wallpaper&nbsp;<span>3:40</span></button></li>
         <li><button type="button" data-title="Pinball Spring" data-seconds="235">Pinball Spring&nbsp;<span>3:55</span></button></li>
         <li><button type="button" data-title="Disco Lounge" data-seconds="253">Disco Lounge&nbsp;<span>4:13</span></button></li>
+        <li><button type="button" data-title="Local Forecast - Elevator" data-seconds="189">Local Forecast - Elevator&nbsp;<span>3:09</span></button></li>
+        <li><button type="button" data-title="Itty Bitty 8 Bit" data-seconds="193">Itty Bitty 8 Bit&nbsp;<span>3:13</span></button></li>
+        <li><button type="button" data-title="Chipper Doodle v2" data-seconds="172">Chipper Doodle v2&nbsp;<span>2:52</span></button></li>
         </ol>
       </details>
     </div>
@@ -29,6 +32,9 @@
       <audio preload="none" src="{{ '/assets/music/wallpaper.mp3' | relative_url }}"><track kind="captions" srclang="en" label="English" src="{{ '/assets/music/captions/wallpaper.vtt' | relative_url }}"></audio>
       <audio preload="none" src="{{ '/assets/music/pinball-spring.mp3' | relative_url }}"><track kind="captions" srclang="en" label="English" src="{{ '/assets/music/captions/pinball-spring.vtt' | relative_url }}"></audio>
       <audio preload="none" src="{{ '/assets/music/disco-lounge.mp3' | relative_url }}"><track kind="captions" srclang="en" label="English" src="{{ '/assets/music/captions/disco-lounge.vtt' | relative_url }}"></audio>
+      <audio preload="none" src="{{ '/assets/music/local-forecast-elevator.mp3' | relative_url }}"><track kind="captions" srclang="en" label="English" src="{{ '/assets/music/captions/local-forecast-elevator.vtt' | relative_url }}"></audio>
+      <audio preload="none" src="{{ '/assets/music/itty-bitty-8-bit.mp3' | relative_url }}"><track kind="captions" srclang="en" label="English" src="{{ '/assets/music/captions/itty-bitty-8-bit.vtt' | relative_url }}"></audio>
+      <audio preload="none" src="{{ '/assets/music/chipper-doodle-v2.mp3' | relative_url }}"><track kind="captions" srclang="en" label="English" src="{{ '/assets/music/captions/chipper-doodle-v2.vtt' | relative_url }}"></audio>
     </div>
   </div>
 </section>

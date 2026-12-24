@@ -1,8 +1,10 @@
 The music of this site's player.
 
-Each file here is an MP3 file downloaded from incompetech.com on
-2026-11-11, unchanged but for its name. What incompetech said about each,
-and the checksums, are in vendor/pristine/music/incompetech-kevin-macleod/.
+Each file here is made from an MP3 file downloaded from incompetech.com and
+is changed: it is smaller, 96 kilobits a second in place of 320, and all but
+local-forecast-elevator.mp3 are quieter, so that the six sound equally loud.
+What incompetech said about each, what was changed and the checksums are in
+vendor/pristine/music/incompetech-kevin-macleod/.
 
 wallpaper.mp3
   "Wallpaper" Kevin MacLeod (incompetech.com)
@@ -16,5 +18,20 @@ pinball-spring.mp3
 
 disco-lounge.mp3
   "Disco Lounge" Kevin MacLeod (incompetech.com)
+  Licensed under Creative Commons: By Attribution 4.0
+  https://creativecommons.org/licenses/by/4.0/
+
+local-forecast-elevator.mp3
+  "Local Forecast - Elevator" Kevin MacLeod (incompetech.com)
+  Licensed under Creative Commons: By Attribution 4.0
+  https://creativecommons.org/licenses/by/4.0/
+
+itty-bitty-8-bit.mp3
+  "Itty Bitty 8 Bit" Kevin MacLeod (incompetech.com)
+  Licensed under Creative Commons: By Attribution 4.0
+  https://creativecommons.org/licenses/by/4.0/
+
+chipper-doodle-v2.mp3
+  "Chipper Doodle v2" Kevin MacLeod (incompetech.com)
   Licensed under Creative Commons: By Attribution 4.0
   https://creativecommons.org/licenses/by/4.0/

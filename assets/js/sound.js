@@ -956,7 +956,7 @@ function _installWhoosh() {
 // small window has the same player, larger. Nothing plays until Play is
 // pressed. The player shows the piece playing, its place in it, Previous,
 // Play or Pause, Next, the volume and the playlist. The music starts at the
-// level the Volume slider has in the page, half. When a piece ends the next
+// level the Volume slider has in the page, full. When a piece ends the next
 // starts, and after the last the first; starting one pauses the others.
 // Leaving a page keeps the piece, its place, its volume and whether it plays
 // for the next page of the tab, which carries on where it was; if the
@@ -965,7 +965,7 @@ function _installWhoosh() {
 // pauses. Turning sounds off pauses the music in every window of the site;
 // pressing play afterwards plays it.
 const MUSIC_WINDOW = 'music-player';
-const MUSIC_FEATURES = 'popup,width=380,height=560';
+const MUSIC_FEATURES = 'popup,width=420,height=704';
 const MUSIC_KEY = 'sounds-music';
 const MUSIC_ICONS = {
   play: '/assets/images/icons/nuvola/actions-player_play.png',
